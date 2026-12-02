@@ -1,109 +1,27 @@
 {
- "run_date": "2026-11-30",
+ "run_date": "2026-12-02",
  "baseline": false,
  "jobs": [
   {
-   "key": "Apple|200695969",
+   "key": "Apple|200697106",
    "company": "Apple",
-   "title": "Analog Circuit Design Engineer",
-   "location": "Cupertino, California; Sunnyvale, California",
-   "req_id": "200695969",
-   "url": "https://jobs.apple.com/en-us/details/200695969-0836/analog-circuit-design-engineer",
-   "posted": "2026-11-30",
+   "title": "DDR Design Engineer",
+   "location": "Cupertino, California; San Diego, California",
+   "req_id": "200697106",
+   "url": "https://jobs.apple.com/en-us/details/200697106-3543/ddr-design-engineer",
+   "posted": "2026-12-02",
    "ncg_signal": "",
    "years_mentioned": [
     10
    ],
    "flags": {},
    "analog_hits": [
-    "analog",
-    "transistor-level",
-    "LDO",
-    "bandgap",
-    "ADC",
-    "DAC",
-    "op-amp",
-    "switched-capacitor"
-   ],
-   "description": "At Apple, we work every single day to craft products that enrich people’s lives. Do you love working on challenges that no one has solved yet? Do you like changing the game? We have an opportunity for a visionary and uncommonly talented IC Designer. As a member of our dynamic group, you will have the rare and rewarding opportunity to craft upcoming products that will delight and inspire millions of Apple’s customers every single day.\nIn this role, the key responsibilities are the following: Involved in specifications of analog portions of IC. Behavioral modeling to validate architectures. Transistor-level feasibility studies for various blocks in ADC/DAC. Crafting blocks and documenting design towards formal design reviews. Drive mask design to implement layout view of designs. Top-level simulations to validate top-level integration. Defining production/bench-level test-plans. Taking lab measurements to validate analog designs. Driving/reviewing yield/lab test results to drive bug fixes. Design for ESD compliance.\nMinimum Qualifications\nBS and a minimum of 10 years relevant industry experience.\nPreferred Qualifications\nDo you have a proven track record of taking chips to production in the following areas?\nDeep knowledge of ADC/DAC architectures and knowing which are suitable for given applications\nDeep knowledge of band-gaps, bias, op-amps, switched-cap circuits, LDOs, feedback and compensation techniques\nProven expertise in the following areas:\nSignificant knowledge of low noise design techniques\nSignificant knowledge of high precision techniques in presence of device mismatch\nExperience in C / Matlab / Verilog modeling\nStrong device physics knowledge as it applies to analog IC designs\nProven working experience in using spectrum analyzers, oscilloscopes, signal generators, etc. to validate analog designs\nExtensive experience working with production test engineers to firm up test plans and design for testability details",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "key": "Apple|200695964",
-   "company": "Apple",
-   "title": "Analog IC Design Engineer",
-   "location": "Cupertino, California; Sunnyvale, California",
-   "req_id": "200695964",
-   "url": "https://jobs.apple.com/en-us/details/200695964-0836/analog-ic-design-engineer",
-   "posted": "2026-11-30",
-   "ncg_signal": "",
-   "years_mentioned": [
-    10
-   ],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "transistor-level",
-    "LDO",
-    "bandgap",
-    "ADC",
-    "DAC",
-    "op-amp",
-    "switched-capacitor"
-   ],
-   "description": "At Apple, we work every single day to craft products that enrich people’s lives. Do you love working on challenges that no one has solved yet? Do you like changing the game? We have an opportunity for a visionary and uncommonly talented IC Designer. As a member of our dynamic group, you will have the rare and rewarding opportunity to craft upcoming products that will delight and inspire millions of Apple’s customers every single day.\nIn this role, the key responsibilities are the following: Involved in specifications of analog portions of IC. Behavioral modeling to validate architectures. Transistor-level feasibility studies for various blocks in ADC/DAC. Crafting blocks and documenting design towards formal design reviews. Drive mask design to implement layout view of designs. Top-level simulations to validate top-level integration. Defining production/bench-level test-plans. Taking lab measurements to validate analog designs. Driving/reviewing yield/lab test results to drive bug fixes. Design for ESD compliance.\nMinimum Qualifications\nBS and a minimum of 10 years relevant industry experience.\nPreferred Qualifications\nDo you have a proven track record of taking chips to production in the following areas?\nDeep knowledge of ADC/DAC architectures and knowing which are suitable for given applications\nDeep knowledge of band-gaps, bias, op-amps, switched-cap circuits, LDOs, feedback and compensation techniques\nProven expertise in the following areas:\nSignificant knowledge of low noise design techniques\nSignificant knowledge of high precision techniques in presence of device mismatch\nExperience in C / Matlab / Verilog modeling\nStrong device physics knowledge as it applies to analog IC designs\nProven working experience in using spectrum analyzers, oscilloscopes, signal generators, etc. to validate analog designs\nExtensive experience working with production test engineers to firm up test plans and design for testability details",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "key": "Apple|200695972",
-   "company": "Apple",
-   "title": "Analog IC Design Engineer",
-   "location": "Cupertino, California; Sunnyvale, California",
-   "req_id": "200695972",
-   "url": "https://jobs.apple.com/en-us/details/200695972-0836/analog-ic-design-engineer",
-   "posted": "2026-11-30",
-   "ncg_signal": "",
-   "years_mentioned": [],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "transistor-level",
-    "LDO",
-    "bandgap",
-    "ADC",
-    "DAC",
-    "op-amp",
-    "switched-capacitor"
-   ],
-   "description": "At Apple, we work every single day to craft products that enrich people’s lives. Do you love working on challenges that no one has solved yet? Do you like changing the game? We have an opportunity for a visionary and uncommonly talented IC Designer. As a member of our dynamic group, you will have the rare and rewarding opportunity to craft upcoming products that will delight and inspire millions of Apple’s customers every single day.\nIn this role, the key responsibilities are the following: Involved in specifications of analog portions of IC. Behavioral modeling to validate architectures. Transistor-level feasibility studies for various blocks in ADC/DAC. Crafting blocks and documenting design towards formal design reviews. Drive mask design to implement layout view of designs. Top-level simulations to validate top-level integration. Defining production/bench-level test-plans. Taking lab measurements to validate analog designs. Driving/reviewing yield/lab test results to drive bug fixes. Design for ESD compliance.\nMinimum Qualifications\nMinimum requirement of a bachelors degree.\nPreferred Qualifications\nDo you have a proven track record of taking chips to production in the following areas?\nDeep knowledge of ADC/DAC architectures and knowing which are suitable for given applications\nDeep knowledge of band-gaps, bias, op-amps, switched-cap circuits, LDOs, feedback and compensation techniques\nProven expertise in the following areas:\nSignificant knowledge of low noise design techniques\nSignificant knowledge of high precision techniques in presence of device mismatch\nExperience in C / Matlab / Verilog modeling\nStrong device physics knowledge as it applies to analog IC designs\nProven working experience in using spectrum analyzers, oscilloscopes, signal generators, etc. to validate analog designs\nExtensive experience working with production test engineers to firm up test plans and design for testability details",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "key": "Apple|200695980",
-   "company": "Apple",
-   "title": "Analog/Mixed-Signal Circuit Design Engineer",
-   "location": "Waltham, Massachusetts",
-   "req_id": "200695980",
-   "url": "https://jobs.apple.com/en-us/details/200695980-6205/analog-mixed-signal-circuit-design-engineer",
-   "posted": "2026-11-30",
-   "ncg_signal": "",
-   "years_mentioned": [],
-   "flags": {},
-   "analog_hits": [
-    "analog",
     "mixed-signal",
-    "LDO",
-    "bandgap",
-    "ADC",
-    "DAC",
-    "PLL",
-    "comparator",
-    "switched-capacitor",
-    "SerDes",
-    "data converter"
+    "tapeout",
+    "bring-up"
    ],
-   "description": "In this role, you will actively work within the Analog & /Mixed-Signal (AMS) team to design and deliver hard IPs to Apple’s products. We have an opportunity for a forward-thinking analog/mixed-signal engineer with background in SERDES, high-speed data converters, PLLs, memory interface circuits, clocking circuits and other analog/mixed-signal circuits. As a member of our team, you will have the rare and exciting ability to work on upcoming products that will surprise and delight millions of Apple’s customers!\nAt Apple, we work every single day to craft products that enrich people’s lives. We love working on challenges that no one has solved yet. Do you have strong fundamentals and enjoy solving technical challenges? Are you passionate about learning new skills and improving the value of your work? This role offers all of this while offering a strong culture where you drive your own career.\nWe have ownership lead development of analog & mixed-signal circuits including SERDES, high-speed data converters, PLLs and other analog mixed-signal circuits. You will be working with multi-functional teams to architect and design innovative analog/mixed-signal circuits. You will also drive mask design to implement layout view of designs. You will coordinate with IP consumers, help define production/bench-level test plans, and conduct design reviews of blocks with peers/management to show design meets spec targets and requirements.\nMinimum Qualifications\nMinimum requirement of a bachelors degree.\nPreferred Qualifications\nIn-depth knowledge of analog mixed-signal concepts like mismatch mitigation, linearity, stability, low-power and low-noise techniques\nExperience with high-speed digital circuits (e.g., serializer, de-serializer, counters, dividers, etc.)\nDesign experience in advanced CMOS technologies such as FinFET technology\nHands-on experience with AMS IC development from definition to high-volume production including layout supervision, bench evaluation, correlation, and characterization\nExperience in lab testing of mixed-signal circuits and experience in using spectrum analyzers, oscilloscopes, signal generators, etc. to validate analog designs\nAble to build VerilogA/AMS behavioral models, analyze and lead characterization data from lab and volume testing\nAbility to drive results, drive what matters and manage complexity\nExcellent written and verbal communication skills and ability to solve challenging cross-functional problems in a team environment\nSolid understanding and expertise in crafting analog/mixed-signal circuit blocks including ADCs, DACs, SERDES, PLLs, DLLs, filters, bandgap, biasing circuits, LDO regulators, amplifiers, comparators, switched-cap circuits and oscillators",
-   "first_seen": "2026-11-30"
+   "description": "At Apple, we work to craft products that enrich people’s lives. If you’re passionate about taking on unsolved challenges, we have a great opportunity for a results-oriented and highly motivated DDR Design Engineer.\nIn this role, you will be responsible for low power and power integrity analysis and optimization of mixed-signal IPs, primarily DDR PHY. That includes from concept level studies and providing direction on performance-power tradeoffs, through implementation stages where you will collaborate with digital, verification, physical design, mixed-signal, architecture, and other teams. You will be expected to deliver high-quality decision-ready tradeoffs analysis and be proficient in data processing and automation, including using AI to get things done efficiently. Responsibilities include supporting projects through tapeout and successful bring-up, including power and performance characterization and post-silicon optimization.\nMinimum Qualifications\nBachelors of Science in Electrical Engineering with minimum 10 years of relevant experience\nPreferred Qualifications\nCircuit and system understanding of low power, PPA tradeoffs, PDN design, and power integrity analysis.\nUnderstanding of DDR PHY and DDR interface in a plus: operation, circuits, and silicon characterization.\nCircuit and system understanding of on-die sensors and silicon characterization.\nDigital design and architecture, logic synthesis and timing constraints.\nPVT corners pre-silicon definition and post-silicon validation/correlation.\nExperience with AI flows and methodologies.\nM.Sc. in Electrical Engineering.",
+   "first_seen": "2026-12-02"
   }
  ],
  "baseline_jobs": []

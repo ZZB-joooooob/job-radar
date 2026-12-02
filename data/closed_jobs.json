@@ -1,4 +1,13 @@
 {
- "run_date": "2026-11-30",
- "jobs": []
+ "run_date": "2026-12-02",
+ "jobs": [
+  {
+   "key": "Texas Instruments|25020487",
+   "company": "Texas Instruments",
+   "title": "Analog Design Engineer",
+   "url": "https://careers.ti.com/job/25020487",
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-30"
+  }
+ ]
 }
