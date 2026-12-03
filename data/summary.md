@@ -1,13 +1,13 @@
-# Job radar — 2026-12-02
+# Job radar — 2026-12-03
 
-- Open matches: 100
+- Open matches: 101
 - New today: 1
-- Closed since last run: 1
+- Closed since last run: 0
 
 | Company | Status | Matched | Seconds |
 |---|---|---|---|
-| Analog Devices | error |  | 902.9 |
-| NVIDIA | error |  | 450.2 |
+| Analog Devices | error |  | 482.7 |
+| NVIDIA | error |  | 1115.5 |
 | Marvell | error |  | 0.0 |
 | Broadcom | error |  | 0.0 |
 | Micron | error |  | 0.0 |
@@ -18,12 +18,12 @@
 | Microchip | error |  | 0.0 |
 | Cadence | error |  | 0.0 |
 | Teledyne FLIR | error |  | 0.0 |
-| Texas Instruments | ok | 15 | 46.5 |
+| Texas Instruments | ok | 15 | 46.3 |
 | Cirrus Logic | ok | 4 | 1.1 |
 | Astera Labs | ok | 0 | 0.8 |
 | Astera Labs (Early Career) | ok | 1 | 0.7 |
-| Apple | ok | 80 | 372.8 |
+| Apple | ok | 81 | 267.5 |
 
 ## New today
 
-- Apple — [DDR Design Engineer](https://jobs.apple.com/en-us/details/200697106-3543/ddr-design-engineer) — Cupertino, California; San Diego, California
+- Apple — [RF/Analog/Mixed Signal Engineer](https://jobs.apple.com/en-us/details/200696204-0836/rf-analog-mixed-signal-engineer) — Cupertino, California
