@@ -1,28 +1,6 @@
 {
- "run_date": "2026-12-03",
+ "run_date": "2026-12-04",
  "baseline": false,
- "jobs": [
-  {
-   "key": "Apple|200696204",
-   "company": "Apple",
-   "title": "RF/Analog/Mixed Signal Engineer",
-   "location": "Cupertino, California",
-   "req_id": "200696204",
-   "url": "https://jobs.apple.com/en-us/details/200696204-0836/rf-analog-mixed-signal-engineer",
-   "posted": "2026-12-03",
-   "ncg_signal": "",
-   "years_mentioned": [
-    2
-   ],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "mixed-signal",
-    "bring-up"
-   ],
-   "description": "Imagine what you can do here. Apple is a place where extraordinary people gather to do their lives best work. Together we create products and experiences people once couldn't have imagined, and now, can't imagine living without. It's the diversity of those people and their ideas that inspires the innovation that runs through everything we do.\nAPPLE INC has the following available in Cupertino, California and various unanticipated locations throughout the USA. Perform concept studies and provide direction in terms of performance, gate count and power for various digital designs. Write detailed design specification and test plans in close collaboration with architecture, circuit designers and verification engineers. Provide high-quality RTL description, including assertions, for the design in which formal tools and static checkers will be used to guarantee RTL quality. Support design verification to insure bug-free first silicon. Drive functional and code coverage as well as timing closure for your designs. Support silicon bring-up, performance and power characterization. Work on high-performance memory interfaces, specifically on the physical layer of the memory subsystem. Responsible for the conditioning of the digital signals exchanged between the memory controller and the physical layer. Convert said digital signals into analog ones (and vice versa) using analog elements such as phase interpolators, delay lines, transmitters, receivers, and phase-locked loops, within the physical layer. Model in RTL of such elements to support the design verification. On the digital side, work on the design of state machines, clock-domain crossing blocks such as FIFO and synchronizers, and calibration blocks (Voltage references, 10 impedances, Equalization). 40 hours/week. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 - $225,300/yr and your base pay will depend on your skills, qualifications, experience, and location.\nPAY & BENEFITS: Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits: https://www.apple.com/careers/us/benefits.html.\nNote: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.\nMinimum Qualifications\nMaster's degree or foreign equivalent in Electrical Engineering or related field and 2 years of experience in the job offered or related occupation.\nExperience and/or education must include:\nUtilizing SystemVerilog/Verilog to write RTL for logic design\nExperience in RTL Design with complex FSMs, and power saving features\nUtilizing CDC tools/techniques with knowledge of multiple clock and reset domains, and resolving related issues\nUtilizing scripting languages (Python, Perl, or TCL) for RTL automation flow\nStatic Timing Analysis for timing closure\nRTL simulation and debug of assertion and checkers to support for DV and post-silicon debug\nLow-power design concepts and implementation including clock gating, power gating\nPreferred Qualifications\nN/A",
-   "first_seen": "2026-12-03"
-  }
- ],
+ "jobs": [],
  "baseline_jobs": []
 }
