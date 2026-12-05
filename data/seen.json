@@ -490,7 +490,8 @@
   "url": "https://jobs.apple.com/en-us/details/200690459-1697/rfic-design-engineer",
   "first_seen": "2026-11-01",
   "last_seen": "2026-12-04",
-  "open": true
+  "open": false,
+  "closed_on": "2026-12-04"
  },
  "Apple|200691665": {
   "company": "Apple",
@@ -1235,7 +1236,8 @@
   "url": "https://jobs.apple.com/en-us/details/200620219-3956/cellular-asic-design-engineer",
   "first_seen": "2026-11-02",
   "last_seen": "2026-12-04",
-  "open": true
+  "open": false,
+  "closed_on": "2026-12-04"
  },
  "Micron|JR106530": {
   "company": "Micron",

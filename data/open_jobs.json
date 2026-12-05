@@ -183,7 +183,7 @@
    "title": "Analog IC Design Engineer",
    "location": "Cupertino, California; Sunnyvale, California",
    "req_id": "200667641",
-   "url": "https://jobs.apple.com/en-us/details/200667641-3956/analog-ic-design-engineer",
+   "url": "https://jobs.apple.com/en-us/details/200667641-0836/analog-ic-design-engineer",
    "posted": "2026-06-10",
    "ncg_signal": "",
    "years_mentioned": [
@@ -509,36 +509,13 @@
    "first_seen": "2026-11-01"
   },
   {
-   "key": "Apple|200620219",
-   "company": "Apple",
-   "title": "Cellular ASIC Design Engineer",
-   "location": "Austin, Texas; San Diego, California; Sunnyvale, California",
-   "req_id": "200620219",
-   "url": "https://jobs.apple.com/en-us/details/200620219-3543/cellular-asic-design-engineer",
-   "posted": "2026-11-05",
-   "ncg_signal": "",
-   "years_mentioned": [
-    10
-   ],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "mixed-signal",
-    "Spectre",
-    "HSPICE",
-    "bring-up"
-   ],
-   "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\nDo you excel at crafting elegant solutions to complex challenges? Do you naturally prioritize the significance of every detail? As a member of our Hardware Technologies group, you'll contribute to designing, optimizing, and manufacturing our next-generation, high-performance, power-efficient cellular chips and system-on-chips (SoC). Your role will be pivotal in ensuring that Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. By joining this group, you'll be responsible for developing and building the technology that powers Apple's devices. We invite you to join us in delivering the next groundbreaking Apple products!\nAs a Cellular ASIC Design Engineer, you'll develop and optimize design and implementation methodology for integrated circuits across multiple focus areas including area efficiency, power optimization, and design technology co-optimization. You'll design innovative products at the block/IP-level and system-level in advanced process technologies (3nm, 2nm and beyond).\nYour primary responsibilities will involve developing best-in-methodologies for optimizing Power, Performance, Area, and Cost efficiency metrics through various approaches:\nDESIGN FLOW & METHODOLOGY DEVELOPMENT:\n- Establish design guidelines, methodologies, and standards for synthesis, place-and-route, timing closure, and signoff processes\n- Develop and optimize EDA tool flows including synthesis tools (DC/DCT/DCG/Genus/Oasis), P&R tools (ICC2/Fusion/Innovus/Aprisa), and signoff tools (PT/PT-SI/Tempus)\n- Drive timing convergence process improvements across design teams to enhance design PPA and yield\n- Create and maintain comprehensive design flows, scripts, and automation tools to improve design productivity and reduce turnaround time\nPHYSICAL DESIGN & IMPLEMENTATION:\n- Identify utilization bottlenecks in physical design and develop architectural, design, and implementation-level solutions to improve utilizations\n- Work with physical design teams on timing closure, collaborating with CAD teams, IP teams and Design Technology teams for flow scripts/tools development and validation\n- Understand RTL to GDS digital flow and provide hands-on contribution for timing signoff of complex SOCs\nANALYSIS & VALIDATION:\n- Perform design technology co-optimization analysis, including optimal operating point analysis for performance/power curves and identification of scaling trends and bottlenecks in advanced technology nodes\n- Conduct Spice simulations (Hspice/Finesim/AFS/Spectre/Infinisim) for PVT corners validation and STA vs spice correlation\n- Perform timing package validation across advanced process technologies and timing signoff specification development\n- Conduct in-depth analysis of design databases and silicon validation data to identify critical issues and improve overall design metrics\n- Understand intricate timing paths (digital, analog, mixed signal) and timing constraints, providing solutions as required\nPOWER & PERFORMANCE OPTIMIZATION:\n- Develop and implement voltage scaling and power optimization methodologies including clock gating, power gating, and dynamic voltage/frequency scaling techniques\n- Use power analysis tools (RedHawk/SeaHawk/Voltus) for comprehensive power signoff and optimization\n- Facilitate and drive STA methodology improvements using industry-leading timing tools and ECO methodologies\nMULTI-FUNCTIONAL COLLABORATION:\n- Collaborate closely with technology and IP teams to enhance efficiency through custom and semi-custom IP development\n- Work closely with process technology, front-end design, physical implementation, CAD, and multi-functional teams to develop innovative solutions\n- Support advanced process technology bring-up from PDK to VLSI design production\n- Drive DFT (Design for Test) methodology improvements including scan insertion, ATPG, and built-in self-test strategies\nTECHNICAL LEADERSHIP:\n- Stay ahead of industry trends and emerging technologies to continuously improve design methodologies\n- Apply strong programming skills (Python, Perl, TCL, Unix shell, C/C++) for methodology automation and enhancement\n- Apply ML modeling experience for advanced design optimization and predictive analysis\nMinimum Qualifications\nMinimum BS and 10+ years of relevant industry experience.\nVLSI background with hands-on experience in RTL to GDSII flows.\nPrior experience in doing Power, Performance, Area and Cost optimizations for SoCs.\nExperience with SoC power flows & Vmin optimization.\nExperience with Design Technology Co-optimization, identifying and solving scaling bottlenecks in new technology nodes.\nRapid prototyping and scripting of methodologies and test chip block implementation.\nPreferred Qualifications\nSolid understanding of Physical Design challenges, proficiency with synthesis, place and route tools, and implementation exploration.\nExperience with Metal stack optimizations.\nExperience performing Early Tech node analysis to identify implementation bottlenecks.\nDesign Technology Co-optimization expertise.\nStrong analytical skills and ability to identify and communicate high return on investment opportunities.\nAbility to apply data science and ML analytics for Frontend and Backend databases, as well as post-silicon data, to identify trends & patterns and fine-tune implementation methodologies.",
-   "first_seen": "2026-11-02"
-  },
-  {
    "key": "Apple|200657368",
    "company": "Apple",
    "title": "Custom Circuits Design Engineer",
    "location": "Beaverton, Oregon; Santa Clara, California",
    "req_id": "200657368",
    "url": "https://jobs.apple.com/en-us/details/200657368-0505/custom-circuits-design-engineer",
-   "posted": "2026-09-17",
+   "posted": "2026-12-04",
    "ncg_signal": "",
    "years_mentioned": [
     3
@@ -1457,33 +1434,6 @@
    ],
    "description": "Imagine what you can do here. Apple is a place where extraordinary people gather to do their lives best work. Together we create products and experiences people once couldn't have imagined, and now, can't imagine living without. It's the diversity of those people and their ideas that inspires the innovation that runs through everything we do.\nAPPLE INC has the following available in Cupertino, California and various unanticipated locations throughout the USA. Perform concept studies and provide direction in terms of performance, gate count and power for various digital designs. Write detailed design specification and test plans in close collaboration with architecture, circuit designers and verification engineers. Provide high-quality RTL description, including assertions, for the design in which formal tools and static checkers will be used to guarantee RTL quality. Support design verification to insure bug-free first silicon. Drive functional and code coverage as well as timing closure for your designs. Support silicon bring-up, performance and power characterization. Work on high-performance memory interfaces, specifically on the physical layer of the memory subsystem. Responsible for the conditioning of the digital signals exchanged between the memory controller and the physical layer. Convert said digital signals into analog ones (and vice versa) using analog elements such as phase interpolators, delay lines, transmitters, receivers, and phase-locked loops, within the physical layer. Model in RTL of such elements to support the design verification. On the digital side, work on the design of state machines, clock-domain crossing blocks such as FIFO and synchronizers, and calibration blocks (Voltage references, 10 impedances, Equalization). 40 hours/week. At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 - $225,300/yr and your base pay will depend on your skills, qualifications, experience, and location.\nPAY & BENEFITS: Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits: https://www.apple.com/careers/us/benefits.html.\nNote: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.\nMinimum Qualifications\nMaster's degree or foreign equivalent in Electrical Engineering or related field and 2 years of experience in the job offered or related occupation.\nExperience and/or education must include:\nUtilizing SystemVerilog/Verilog to write RTL for logic design\nExperience in RTL Design with complex FSMs, and power saving features\nUtilizing CDC tools/techniques with knowledge of multiple clock and reset domains, and resolving related issues\nUtilizing scripting languages (Python, Perl, or TCL) for RTL automation flow\nStatic Timing Analysis for timing closure\nRTL simulation and debug of assertion and checkers to support for DV and post-silicon debug\nLow-power design concepts and implementation including clock gating, power gating\nPreferred Qualifications\nN/A",
    "first_seen": "2026-12-03"
-  },
-  {
-   "key": "Apple|200690459",
-   "company": "Apple",
-   "title": "RFIC Design Engineer",
-   "location": "Irvine, California",
-   "req_id": "200690459",
-   "url": "https://jobs.apple.com/en-us/details/200690459-1697/rfic-design-engineer",
-   "posted": "2026-10-28",
-   "ncg_signal": "",
-   "years_mentioned": [
-    3
-   ],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "mixed-signal",
-    "transistor-level",
-    "PLL",
-    "Spectre",
-    "Virtuoso",
-    "data converter",
-    "VCO",
-    "LNA"
-   ],
-   "description": "Do you have a passion for invention and self-challenge? Do you thrive with pushing the limits of what’s considered feasible? As part of a world-class modem team, you’ll craft groundbreaking embedded firmware that delivers more performance in our products than ever. You’ll work across fields to transform improved hardware elements into a single, integrated design. Join us, and you’ll help us innovate new cellular technologies that continually outperform the previous iterations! By collaborating with other product development groups across Apple, you’ll push the industry boundaries of what wireless systems can do and improve the product experience for our customers worldwide. Do you want to have an impact on every single Apple product? The wireless RFIC team architects, designs, and validates radio transceivers integrated into wireless SoCs. Our wireless organization is responsible for all aspects of wireless silicon development that transform the user experience at the product level, all of which is driven by an outstanding vertically integrated engineering team spanning RF/Analog architecture and design, Systems/PHY/MAC architecture and design, VLSI/RTL design and integration, Emulation, Design Verification, Test and Validation, and FW/SW engineering! As an RFIC Design Engineer within the Wireless Radio team, you will be at the center of a wireless SoC design group, giving to Apple’s groundbreaking wireless connectivity solutions into hundreds of millions of products.\nYou will provide RFIC designs for wireless SoC and drive them to mass production for Apple’s Wireless Connectivity products. Responsibilities include: Hands-on design contributions, from concept, architecture, and topology to transistor-level feasibility studies, power, area, and performance trade-off analysis to actual design, simulations, and extractions. Design and deliver radio transceiver building blocks and chains, including TX, RX, and PLL-LOGen for wireless connectivity products. Work closely with RF Systems on block-level and high-level specifications of the TX RX line-ups and PLL-LOGen and on the accurate distribution of spec margins in the chain. Design of RF and Analog loopbacks for calibration and compensation. Work through Co-Existence scenarios and design to meet the CoEx requirements. We collaborate closely with RFIC test engineers in the setup, debugging, and optimization of the wireless connectivity chip throughout productization. Provide design versus silicon measurements correlation and compliance with specifications for volume production.\nMinimum Qualifications\nBS and 3 + years of relevant industry experience.\nUnderstanding of analog design concepts such as noise analysis, linearity, mismatch, stability, and other analog impairments.\nExperienced in Cadence Virtuoso, Spectre RF, Matlab, EM simulation (EMX, HFSS), and similar tools.\nRF/analog and mixed-signal design experience in ground-breaking RF CMOS design.\nDeep understanding of analog, mixed-signal, and RF circuit design. This includes the design of LNAs, PAs, PLL/VCO/DCO/LOGEN blocks, mixers, baseband filters and amplifiers, data converters, and calibration methods associated with such high-performance wireless systems.\nExperienced in Silicon characterization and debugging.\nPreferred Qualifications\nMSEE and PhD plus relevant industry experience.\nDeep experience in crafting and bringing wireless transceivers into mass production is a plus.\nFamiliarity with various RF transceiver architectures and their trade-offs and system specifications, and ability to work with system architects to translate system requirements into circuit requirements at the IC level.\nUnderstanding of the impact of modulation type on radio architecture and requirements.\nProven capability to work with digital design groups for an optimum partition between digital and analog domains.\nFamiliarity with mixed-signal mode verification methodology (SystemVerilog, AMS, Nanotime).",
-   "first_seen": "2026-11-01"
   },
   {
    "key": "Apple|200623898",

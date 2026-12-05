@@ -1,4 +1,21 @@
 {
  "run_date": "2026-12-04",
- "jobs": []
+ "jobs": [
+  {
+   "key": "Apple|200690459",
+   "company": "Apple",
+   "title": "RFIC Design Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200690459-1697/rfic-design-engineer",
+   "first_seen": "2026-11-01",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "key": "Apple|200620219",
+   "company": "Apple",
+   "title": "Cellular ASIC Design Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200620219-3956/cellular-asic-design-engineer",
+   "first_seen": "2026-11-02",
+   "last_seen": "2026-12-04"
+  }
+ ]
 }
