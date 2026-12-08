@@ -1,18 +1,18 @@
 {
- "run_date": "2026-12-06",
+ "run_date": "2026-12-08",
  "companies": {
   "Analog Devices": {
    "status": "error",
    "ats": "workday",
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-   "seconds": 1238.5,
+   "seconds": 450.1,
    "retried": true
   },
   "NVIDIA": {
    "status": "error",
    "ats": "workday",
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "seconds": 482.9,
+   "seconds": 450.2,
    "retried": true
   },
   "Marvell": {
@@ -88,37 +88,37 @@
   "Texas Instruments": {
    "status": "ok",
    "ats": "oracle",
-   "raw_results": 1104,
+   "raw_results": 1108,
    "matched": 15,
-   "seconds": 48.1
+   "seconds": 47.8
   },
   "Cirrus Logic": {
    "status": "ok",
    "ats": "lever",
-   "raw_results": 129,
+   "raw_results": 128,
    "matched": 4,
-   "seconds": 1.4
+   "seconds": 1.2
   },
   "Astera Labs": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 183,
+   "raw_results": 181,
    "matched": 0,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   "Astera Labs (Early Career)": {
    "status": "ok",
    "ats": "greenhouse",
    "raw_results": 72,
    "matched": 1,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   "Apple": {
    "status": "ok",
    "ats": "apple",
-   "raw_results": 897,
+   "raw_results": 900,
    "matched": 79,
-   "seconds": 190.0
+   "seconds": 324.2
   }
  }
 }

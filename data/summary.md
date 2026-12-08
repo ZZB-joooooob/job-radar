@@ -1,4 +1,4 @@
-# Job radar — 2026-12-06
+# Job radar — 2026-12-08
 
 - Open matches: 99
 - New today: 0
@@ -6,8 +6,8 @@
 
 | Company | Status | Matched | Seconds |
 |---|---|---|---|
-| Analog Devices | error |  | 1238.5 |
-| NVIDIA | error |  | 482.9 |
+| Analog Devices | error |  | 450.1 |
+| NVIDIA | error |  | 450.2 |
 | Marvell | error |  | 0.0 |
 | Broadcom | error |  | 0.0 |
 | Micron | error |  | 0.0 |
@@ -18,8 +18,8 @@
 | Microchip | error |  | 0.0 |
 | Cadence | error |  | 0.0 |
 | Teledyne FLIR | error |  | 0.0 |
-| Texas Instruments | ok | 15 | 48.1 |
-| Cirrus Logic | ok | 4 | 1.4 |
-| Astera Labs | ok | 0 | 0.9 |
-| Astera Labs (Early Career) | ok | 1 | 0.6 |
-| Apple | ok | 79 | 190.0 |
+| Texas Instruments | ok | 15 | 47.8 |
+| Cirrus Logic | ok | 4 | 1.2 |
+| Astera Labs | ok | 0 | 0.8 |
+| Astera Labs (Early Career) | ok | 1 | 0.7 |
+| Apple | ok | 79 | 324.2 |
