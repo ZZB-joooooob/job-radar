@@ -1,33 +1,32 @@
 {
- "run_date": "2026-12-08",
+ "run_date": "2026-12-10",
  "companies": {
   "Analog Devices": {
    "status": "error",
    "ats": "workday",
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-   "seconds": 1566.5,
+   "seconds": 450.2,
    "retried": true
   },
   "NVIDIA": {
-   "status": "ok",
+   "status": "error",
    "ats": "workday",
-   "raw_results": 732,
-   "matched": 0,
-   "seconds": 1083.5,
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+   "seconds": 482.8,
    "retried": true
   },
   "Marvell": {
    "status": "error",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
-   "seconds": 453.0,
+   "seconds": 0.0,
+   "detail": "skipped: Workday kept answering 429",
    "retried": true
   },
   "Broadcom": {
    "status": "error",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
-   "seconds": 453.1,
+   "seconds": 0.0,
+   "detail": "skipped: Workday kept answering 429",
    "retried": true
   },
   "Micron": {
@@ -89,37 +88,37 @@
   "Texas Instruments": {
    "status": "ok",
    "ats": "oracle",
-   "raw_results": 1104,
+   "raw_results": 1106,
    "matched": 15,
-   "seconds": 51.2
+   "seconds": 47.4
   },
   "Cirrus Logic": {
    "status": "ok",
    "ats": "lever",
-   "raw_results": 123,
+   "raw_results": 124,
    "matched": 4,
-   "seconds": 1.2
+   "seconds": 1.1
   },
   "Astera Labs": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 184,
+   "raw_results": 176,
    "matched": 0,
    "seconds": 0.8
   },
   "Astera Labs (Early Career)": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 72,
+   "raw_results": 71,
    "matched": 1,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   "Apple": {
    "status": "ok",
    "ats": "apple",
-   "raw_results": 895,
+   "raw_results": 894,
    "matched": 79,
-   "seconds": 299.8
+   "seconds": 367.2
   }
  }
 }
