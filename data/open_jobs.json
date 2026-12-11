@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-10",
+ "run_date": "2026-12-11",
  "jobs": [
   {
    "key": "Apple|200693797",
@@ -159,7 +159,7 @@
    "title": "Analog IC Design Engineer",
    "location": "Beaverton, Oregon; Cupertino, California; Melbourne, Florida; San Diego, California; Sunnyvale, California; Waltham, Massachusetts",
    "req_id": "200691120",
-   "url": "https://jobs.apple.com/en-us/details/200691120-3543/analog-ic-design-engineer",
+   "url": "https://jobs.apple.com/en-us/details/200691120-2076/analog-ic-design-engineer",
    "posted": "2026-10-26",
    "ncg_signal": "",
    "years_mentioned": [],
@@ -530,6 +530,28 @@
    "first_seen": "2026-11-01"
   },
   {
+   "key": "Apple|200697121",
+   "company": "Apple",
+   "title": "DDR Design Engineer",
+   "location": "Cupertino, California; San Diego, California",
+   "req_id": "200697121",
+   "url": "https://jobs.apple.com/en-us/details/200697121-3543/ddr-design-engineer",
+   "posted": "2026-12-10",
+   "ncg_signal": "",
+   "years_mentioned": [
+    3,
+    5
+   ],
+   "flags": {},
+   "analog_hits": [
+    "mixed-signal",
+    "tapeout",
+    "bring-up"
+   ],
+   "description": "At Apple, we work to craft products that enrich people’s lives. If you’re passionate about taking on unsolved challenges, we have a great opportunity for a results-oriented and highly motivated DDR Design Engineer.\nIn this role, you will be responsible for low power and power integrity analysis and optimization of mixed-signal IPs, primarily DDR PHY. That includes from concept level studies and providing direction on performance-power tradeoffs, through implementation stages where you will collaborate with digital, verification, physical design, mixed-signal, architecture, and other teams. You will be expected to deliver high-quality decision-ready tradeoffs analysis and be proficient in data processing and automation, including using AI to get things done efficiently. Responsibilities include supporting projects through tapeout and successful bring-up, including power and performance characterization and post-silicon optimization.\nMinimum Qualifications\nBachelors of Science in Electrical Engineering with minimum 3 years of relevant experience\nPreferred Qualifications\nCircuit and system understanding of low power, PPA tradeoffs, PDN design, and power integrity analysis.\nUnderstanding of DDR PHY and DDR interface in a plus: operation, circuits, and silicon characterization.\nCircuit and system understanding of on-die sensors and silicon characterization.\nDigital design and architecture, logic synthesis and timing constraints.\nPVT corners pre-silicon definition and post-silicon validation/correlation.\nExperience with AI flows and methodologies.\nM.Sc. in Electrical Engineering with 3-5 years experience.",
+   "first_seen": "2026-12-11"
+  },
+  {
    "key": "Apple|200697106",
    "company": "Apple",
    "title": "DDR Design Engineer",
@@ -549,6 +571,27 @@
    ],
    "description": "At Apple, we work to craft products that enrich people’s lives. If you’re passionate about taking on unsolved challenges, we have a great opportunity for a results-oriented and highly motivated DDR Design Engineer.\nIn this role, you will be responsible for low power and power integrity analysis and optimization of mixed-signal IPs, primarily DDR PHY. That includes from concept level studies and providing direction on performance-power tradeoffs, through implementation stages where you will collaborate with digital, verification, physical design, mixed-signal, architecture, and other teams. You will be expected to deliver high-quality decision-ready tradeoffs analysis and be proficient in data processing and automation, including using AI to get things done efficiently. Responsibilities include supporting projects through tapeout and successful bring-up, including power and performance characterization and post-silicon optimization.\nMinimum Qualifications\nBachelors of Science in Electrical Engineering with minimum 10 years of relevant experience\nPreferred Qualifications\nCircuit and system understanding of low power, PPA tradeoffs, PDN design, and power integrity analysis.\nUnderstanding of DDR PHY and DDR interface in a plus: operation, circuits, and silicon characterization.\nCircuit and system understanding of on-die sensors and silicon characterization.\nDigital design and architecture, logic synthesis and timing constraints.\nPVT corners pre-silicon definition and post-silicon validation/correlation.\nExperience with AI flows and methodologies.\nM.Sc. in Electrical Engineering.",
    "first_seen": "2026-12-02"
+  },
+  {
+   "key": "Apple|200662899",
+   "company": "Apple",
+   "title": "DDR Mixed-Signal Circuit Design Engineer",
+   "location": "San Francisco Bay Area, California; Austin, Texas; Beaverton, Oregon; Melbourne, Florida; San Diego, California; Waltham, Massachusetts",
+   "req_id": "200662899",
+   "url": "https://jobs.apple.com/en-us/details/200662899-3543/ddr-mixed-signal-circuit-design-engineer",
+   "posted": "2026-12-10",
+   "ncg_signal": "",
+   "years_mentioned": [
+    10
+   ],
+   "flags": {},
+   "analog_hits": [
+    "analog",
+    "mixed-signal",
+    "transistor-level"
+   ],
+   "description": "At Apple, we work every single day to craft products that enrich people’s lives. Do you love working on challenges that no one has solved yet? We have an opportunity for a detailed and extraordinarily hardworking PHY Analog/Mixed-Signal Circuit Designer. As a member of our multifaceted group, you will have the unique and great opportunity to shape upcoming products that will delight and inspire millions of Apple’s customers every day!\nIn this role, we are the center of a PHY design effort collaborating with Platform Architecture, Logic Designers, SIPI, Layout, DV and Timing Teams, with a critical impact on delivering best in class PHY designs. You will be required to do transistor level Analog/Mixed-Signal Circuit Designs, working with Layout Teams on the physical implementation of industry leading PHY designs. The ideal candidate will have significant experience in Analog/Mixed-Signal Circuit Design.\nAs an Analog/Mixed-Signal Circuit Design Engineer, you will be involved with all phases of high-performance PHY designs from architectural concept to delivery of our final GDS.\nMinimum Qualifications\nBS and a minimum of 10 years relevant industry experience\nPreferred Qualifications\nProven understanding of all aspects of Analog/Mixed Signal Circuit Design of PHYs. TX, RX, Delay Locked Loops, Phase Interpolators, Delay Lines, Duty Cycle Correctors, reference generators, etc.\nKnowledge of Basic SoC Architecture and HDL languages like Verilog to be able to collaborate with logic design team.\nSolid understanding of Circuit Verification tools (Simulators, Extraction, EMIR, Noise, SigEM, etc.).\nGenerate block/chip level specifications.\nPerform block level verification to close the design by meeting performance, power and area specifications.\nParticipate in establishing Design Methodologies to ensure accurate, by construction designs.",
+   "first_seen": "2026-12-11"
   },
   {
    "key": "Apple|200674138",
