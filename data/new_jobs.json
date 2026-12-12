@@ -1,49 +1,25 @@
 {
- "run_date": "2026-12-11",
+ "run_date": "2026-12-12",
  "baseline": false,
  "jobs": [
   {
-   "key": "Apple|200697121",
-   "company": "Apple",
-   "title": "DDR Design Engineer",
-   "location": "Cupertino, California; San Diego, California",
-   "req_id": "200697121",
-   "url": "https://jobs.apple.com/en-us/details/200697121-3543/ddr-design-engineer",
-   "posted": "2026-12-10",
+   "key": "Astera Labs|2026-149-2",
+   "company": "Astera Labs",
+   "title": "Applied AI for Custom Silicon (Analog & Photonics)",
+   "location": "San Jose, California, United States",
+   "req_id": "2026-149-2",
+   "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4728001005",
+   "posted": "2026-12-11",
    "ncg_signal": "",
-   "years_mentioned": [
-    3,
-    5
-   ],
-   "flags": {},
-   "analog_hits": [
-    "mixed-signal",
-    "tapeout",
-    "bring-up"
-   ],
-   "description": "At Apple, we work to craft products that enrich people’s lives. If you’re passionate about taking on unsolved challenges, we have a great opportunity for a results-oriented and highly motivated DDR Design Engineer.\nIn this role, you will be responsible for low power and power integrity analysis and optimization of mixed-signal IPs, primarily DDR PHY. That includes from concept level studies and providing direction on performance-power tradeoffs, through implementation stages where you will collaborate with digital, verification, physical design, mixed-signal, architecture, and other teams. You will be expected to deliver high-quality decision-ready tradeoffs analysis and be proficient in data processing and automation, including using AI to get things done efficiently. Responsibilities include supporting projects through tapeout and successful bring-up, including power and performance characterization and post-silicon optimization.\nMinimum Qualifications\nBachelors of Science in Electrical Engineering with minimum 3 years of relevant experience\nPreferred Qualifications\nCircuit and system understanding of low power, PPA tradeoffs, PDN design, and power integrity analysis.\nUnderstanding of DDR PHY and DDR interface in a plus: operation, circuits, and silicon characterization.\nCircuit and system understanding of on-die sensors and silicon characterization.\nDigital design and architecture, logic synthesis and timing constraints.\nPVT corners pre-silicon definition and post-silicon validation/correlation.\nExperience with AI flows and methodologies.\nM.Sc. in Electrical Engineering with 3-5 years experience.",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "key": "Apple|200662899",
-   "company": "Apple",
-   "title": "DDR Mixed-Signal Circuit Design Engineer",
-   "location": "San Francisco Bay Area, California; Austin, Texas; Beaverton, Oregon; Melbourne, Florida; San Diego, California; Waltham, Massachusetts",
-   "req_id": "200662899",
-   "url": "https://jobs.apple.com/en-us/details/200662899-3543/ddr-mixed-signal-circuit-design-engineer",
-   "posted": "2026-12-10",
-   "ncg_signal": "",
-   "years_mentioned": [
-    10
-   ],
+   "years_mentioned": [],
    "flags": {},
    "analog_hits": [
     "analog",
     "mixed-signal",
-    "transistor-level"
+    "Virtuoso"
    ],
-   "description": "At Apple, we work every single day to craft products that enrich people’s lives. Do you love working on challenges that no one has solved yet? We have an opportunity for a detailed and extraordinarily hardworking PHY Analog/Mixed-Signal Circuit Designer. As a member of our multifaceted group, you will have the unique and great opportunity to shape upcoming products that will delight and inspire millions of Apple’s customers every day!\nIn this role, we are the center of a PHY design effort collaborating with Platform Architecture, Logic Designers, SIPI, Layout, DV and Timing Teams, with a critical impact on delivering best in class PHY designs. You will be required to do transistor level Analog/Mixed-Signal Circuit Designs, working with Layout Teams on the physical implementation of industry leading PHY designs. The ideal candidate will have significant experience in Analog/Mixed-Signal Circuit Design.\nAs an Analog/Mixed-Signal Circuit Design Engineer, you will be involved with all phases of high-performance PHY designs from architectural concept to delivery of our final GDS.\nMinimum Qualifications\nBS and a minimum of 10 years relevant industry experience\nPreferred Qualifications\nProven understanding of all aspects of Analog/Mixed Signal Circuit Design of PHYs. TX, RX, Delay Locked Loops, Phase Interpolators, Delay Lines, Duty Cycle Correctors, reference generators, etc.\nKnowledge of Basic SoC Architecture and HDL languages like Verilog to be able to collaborate with logic design team.\nSolid understanding of Circuit Verification tools (Simulators, Extraction, EMIR, Noise, SigEM, etc.).\nGenerate block/chip level specifications.\nPerform block level verification to close the design by meeting performance, power and area specifications.\nParticipate in establishing Design Methodologies to ensure accurate, by construction designs.",
-   "first_seen": "2026-12-11"
+   "description": "Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI. Astera Labs’ Intelligent Connectivity Platform integrates CXL®, Ethernet, NVLink, PCIe®, and UALink™ semiconductor-based technologies with the company’s COSMOS software suite to unify diverse components into cohesive, flexible systems that deliver end-to-end scale-up, and scale-out connectivity. The company’s custom connectivity solutions business complements its standards-based portfolio, enabling customers to deploy tailored architectures to meet their unique infrastructure requirements. Discover more at www.asteralabs.com .\nRole overview\nAstera Labs already has agentic workflows for custom analog design in Cadence Virtuoso and photonic design in Flexcompute PhotonForge . We’re looking for an Applied AI engineer to support and extend those workflows, with analog as the primary focus. You’ll work directly with designers to troubleshoot real runs, improve reliability, and add capabilities where they reduce design effort or shorten iteration time. Designers retain control over design decisions and signoff.\nYou’ll also contribute to ongoing digital design AI efforts, such as RTL design assistance, verification, and design-flow automation. This is a secondary responsibility: you’ll work with the teams that own those efforts and share tools and evaluation methods where they help.\nThe target candidate has a master’s degree and approximately three years of experience in related areas such as AI/ML engineering, EDA or engineering automation, custom/analog design workflows, or photonic design tools. The engineer will deliver improvements to existing workflows in close partnership with domain experts.\nWhat you will do\n- Support and extend the existing interactive Virtuoso agent. Diagnose workflow and integration failures with designers and CAD engineers, and add capabilities through existing bridges and supported Cadence interfaces. Keep changes inspectable, reversible, and subject to designer approval.\n- Work with analog designers to improve selected steps across schematic and testbench creation, simulation setup and debugging, result analysis, design migration, parameter optimization, layout iteration, and design checks.\n- Prototype layout assistance that uses Virtuoso’s native placement and routing capabilities where appropriate. Support early, useful layout and parasitic feedback; do not treat an approximate layout or an agent-generated result as signoff.\n- Develop and maintain reusable workflow skills, scripts, checks, and project-specific context so that successful approaches and design learnings can be applied again. Prefer deterministic automation for repeatable operations; use an agent when interpretation or a choice among actions is needed.\n- Support and extend the existing PhotonForge workflows with photonics engineers. Improve how workflow skills carry design intent and project constraints through tool execution, simulation or analysis, and designer review.\n- Improve the reliability of photonic workflows before optimizing agent harnesses: establish representative tasks and quality criteria, make runs reproducible, capture failures, and use benchmark tasks where they reflect real engineering outcomes.\n- Collaborate with analog, optical, CAD, and digital design engineers to identify the bottleneck, define a safe integration point, and validate changes against known designs, checks, and expert review.\n- Supplement ongoing digital design AI projects with targeted contributions, such as tool integrations, RTL design assistance, verification support, or reusable evaluation and automation components.\n- Make workflow components interoperable with existing design tools and handoffs. Use supported interfaces and reusable adapters so teams can share scripts, checks, and evaluation components where practical.\n- Baseline representative tasks before making changes. Measure turnaround time, hands-on engineering time, and recurring failures against the current workflow, and verify that improvements meet agreed design-quality checks.\n- Track model, compute, and EDA license costs alongside time saved. Use an existing tool or script when it can perform the task reliably at lower cost.\n- Follow company requirements for design data, PDKs, model endpoints, access control, and approved compute environments.\nRequired qualifications\n- Master’s degree in electrical/computer engineering, computer science, applied mathematics, or a related field, and approximately three years of relevant experience in AI/ML engineering, EDA, engineering automation, or a closely related area.\n- Strong software engineering skills in Python and experience building maintainable automation, APIs, integrations, or developer tools.\n- Experience with LLM-based agents or other AI systems that use tools, structured context, retrieval, workflows, or evaluation—not only prompt-based demonstrations.\n- Experience working with technical users to understand a real workflow, define acceptance criteria, and iterate based on observed failures.\n- Ability to reason about engineering data and tool outputs, build testable workflows, and clearly distinguish a plausible result from a validated result.\n- Clear written and verbal communication, including the ability to document assumptions, limitations, and operating procedures for design engineers.\nPreferred qualifications\n- Experience with EDA, custom IC, analog/mixed-signal, silicon photonics, or adjacent engineering design automation.\n- Hands-on exposure to Cadence Virtuoso and related interfaces or automation, such as SKILL, OCEAN, ADE/Maestro, simulation flows, or a supported agent bridge.\n- Exposure to photonic design and simulation workflows, including PhotonForge / Flexcompute , PDK-based design, layout constraints, or photonic circuit analysis.\n- Familiarity with semiconductor design artifacts such as schematics, netlists, testbenches, waveforms, parasitics , layouts, DRC/LVS, and PVT or corner analysis.\n- Experience building evaluation harnesses, task benchmarks, regression tests, or feedback loops for AI-enabled engineering software.\n- Familiarity with RTL, SystemVerilog , digital verification, synthesis, or other digital chip design flows.\n- Experience optimizing model and tool usage for latency, reliability, and cost.\nSalary range is $160,500 to $200,000 depending on experience, level, and business need. This role may be eligible for discretionary bonus, incentives and benefits.\nWe know that creativity and innovation happen more often when teams include diverse ideas, backgrounds, and experiences, and we actively encourage everyone with relevant experience to apply, including people of color, LGBTQ+ and non-binary people, veterans, parents, and individuals with disabilities.",
+   "first_seen": "2026-12-12"
   }
  ],
  "baseline_jobs": []
