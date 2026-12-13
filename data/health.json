@@ -1,11 +1,11 @@
 {
- "run_date": "2026-12-12",
+ "run_date": "2026-12-13",
  "companies": {
   "Analog Devices": {
    "status": "error",
    "ats": "workday",
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-   "seconds": 450.2,
+   "seconds": 450.7,
    "retried": true
   },
   "NVIDIA": {
@@ -88,16 +88,16 @@
   "Texas Instruments": {
    "status": "ok",
    "ats": "oracle",
-   "raw_results": 1103,
+   "raw_results": 1101,
    "matched": 15,
-   "seconds": 46.6
+   "seconds": 47.8
   },
   "Cirrus Logic": {
    "status": "ok",
    "ats": "lever",
    "raw_results": 125,
    "matched": 4,
-   "seconds": 1.2
+   "seconds": 1.3
   },
   "Astera Labs": {
    "status": "ok",
@@ -118,7 +118,7 @@
    "ats": "apple",
    "raw_results": 908,
    "matched": 81,
-   "seconds": 281.9
+   "seconds": 175.2
   }
  }
 }

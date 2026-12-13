@@ -1,12 +1,12 @@
-# Job radar — 2026-12-12
+# Job radar — 2026-12-13
 
 - Open matches: 102
-- New today: 1
+- New today: 0
 - Closed since last run: 0
 
 | Company | Status | Matched | Seconds |
 |---|---|---|---|
-| Analog Devices | error |  | 450.2 |
+| Analog Devices | error |  | 450.7 |
 | NVIDIA | error |  | 450.2 |
 | Marvell | error |  | 0.0 |
 | Broadcom | error |  | 0.0 |
@@ -18,12 +18,8 @@
 | Microchip | error |  | 0.0 |
 | Cadence | error |  | 0.0 |
 | Teledyne FLIR | error |  | 0.0 |
-| Texas Instruments | ok | 15 | 46.6 |
-| Cirrus Logic | ok | 4 | 1.2 |
+| Texas Instruments | ok | 15 | 47.8 |
+| Cirrus Logic | ok | 4 | 1.3 |
 | Astera Labs | ok | 1 | 0.8 |
 | Astera Labs (Early Career) | ok | 1 | 0.6 |
-| Apple | ok | 81 | 281.9 |
-
-## New today
-
-- Astera Labs — [Applied AI for Custom Silicon (Analog & Photonics)](https://job-boards.greenhouse.io/asteralabs/jobs/4728001005) — San Jose, California, United States
+| Apple | ok | 81 | 175.2 |
