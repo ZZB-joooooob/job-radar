@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-14",
+ "run_date": "2026-12-15",
  "jobs": [
   {
    "key": "Apple|200693797",
@@ -159,7 +159,7 @@
    "title": "Analog IC Design Engineer",
    "location": "Beaverton, Oregon; Cupertino, California; Melbourne, Florida; San Diego, California; Sunnyvale, California; Waltham, Massachusetts",
    "req_id": "200691120",
-   "url": "https://jobs.apple.com/en-us/details/200691120-3543/analog-ic-design-engineer",
+   "url": "https://jobs.apple.com/en-us/details/200691120-2076/analog-ic-design-engineer",
    "posted": "2026-10-26",
    "ncg_signal": "",
    "years_mentioned": [],
@@ -530,6 +530,27 @@
    "first_seen": "2026-11-01"
   },
   {
+   "key": "Apple|200697106",
+   "company": "Apple",
+   "title": "DDR Design Engineer",
+   "location": "Cupertino, California; San Diego, California",
+   "req_id": "200697106",
+   "url": "https://jobs.apple.com/en-us/details/200697106-3543/ddr-design-engineer",
+   "posted": "2026-12-15",
+   "ncg_signal": "",
+   "years_mentioned": [
+    10
+   ],
+   "flags": {},
+   "analog_hits": [
+    "mixed-signal",
+    "tapeout",
+    "bring-up"
+   ],
+   "description": "At Apple, we work to craft products that enrich people’s lives. If you’re passionate about taking on unsolved challenges, we have a great opportunity for a results-oriented and highly motivated DDR Design Engineer.\nIn this role, you will be responsible for low power and power integrity analysis and optimization of mixed-signal IPs, primarily DDR PHY. That includes from concept level studies and providing direction on performance-power tradeoffs, through implementation stages where you will collaborate with digital, verification, physical design, mixed-signal, architecture, and other teams. You will be expected to deliver high-quality decision-ready tradeoffs analysis and be proficient in data processing and automation, including using AI to get things done efficiently. Responsibilities include supporting projects through tapeout and successful bring-up, including power and performance characterization and post-silicon optimization.\nMinimum Qualifications\nBachelors of Science in Electrical Engineering with minimum 10 years of relevant experience\nPreferred Qualifications\nCircuit and system understanding of low power, PPA tradeoffs, PDN design, and power integrity analysis.\nUnderstanding of DDR PHY and DDR interface in a plus: operation, circuits, and silicon characterization.\nCircuit and system understanding of on-die sensors and silicon characterization.\nDigital design and architecture, logic synthesis and timing constraints.\nPVT corners pre-silicon definition and post-silicon validation/correlation.\nExperience with AI flows and methodologies.\nM.Sc. in Electrical Engineering.",
+   "first_seen": "2026-12-02"
+  },
+  {
    "key": "Apple|200697121",
    "company": "Apple",
    "title": "DDR Design Engineer",
@@ -550,27 +571,6 @@
    ],
    "description": "At Apple, we work to craft products that enrich people’s lives. If you’re passionate about taking on unsolved challenges, we have a great opportunity for a results-oriented and highly motivated DDR Design Engineer.\nIn this role, you will be responsible for low power and power integrity analysis and optimization of mixed-signal IPs, primarily DDR PHY. That includes from concept level studies and providing direction on performance-power tradeoffs, through implementation stages where you will collaborate with digital, verification, physical design, mixed-signal, architecture, and other teams. You will be expected to deliver high-quality decision-ready tradeoffs analysis and be proficient in data processing and automation, including using AI to get things done efficiently. Responsibilities include supporting projects through tapeout and successful bring-up, including power and performance characterization and post-silicon optimization.\nMinimum Qualifications\nBachelors of Science in Electrical Engineering with minimum 3 years of relevant experience\nPreferred Qualifications\nCircuit and system understanding of low power, PPA tradeoffs, PDN design, and power integrity analysis.\nUnderstanding of DDR PHY and DDR interface in a plus: operation, circuits, and silicon characterization.\nCircuit and system understanding of on-die sensors and silicon characterization.\nDigital design and architecture, logic synthesis and timing constraints.\nPVT corners pre-silicon definition and post-silicon validation/correlation.\nExperience with AI flows and methodologies.\nM.Sc. in Electrical Engineering with 3-5 years experience.",
    "first_seen": "2026-12-11"
-  },
-  {
-   "key": "Apple|200697106",
-   "company": "Apple",
-   "title": "DDR Design Engineer",
-   "location": "Cupertino, California; San Diego, California",
-   "req_id": "200697106",
-   "url": "https://jobs.apple.com/en-us/details/200697106-3543/ddr-design-engineer",
-   "posted": "2026-12-02",
-   "ncg_signal": "",
-   "years_mentioned": [
-    10
-   ],
-   "flags": {},
-   "analog_hits": [
-    "mixed-signal",
-    "tapeout",
-    "bring-up"
-   ],
-   "description": "At Apple, we work to craft products that enrich people’s lives. If you’re passionate about taking on unsolved challenges, we have a great opportunity for a results-oriented and highly motivated DDR Design Engineer.\nIn this role, you will be responsible for low power and power integrity analysis and optimization of mixed-signal IPs, primarily DDR PHY. That includes from concept level studies and providing direction on performance-power tradeoffs, through implementation stages where you will collaborate with digital, verification, physical design, mixed-signal, architecture, and other teams. You will be expected to deliver high-quality decision-ready tradeoffs analysis and be proficient in data processing and automation, including using AI to get things done efficiently. Responsibilities include supporting projects through tapeout and successful bring-up, including power and performance characterization and post-silicon optimization.\nMinimum Qualifications\nBachelors of Science in Electrical Engineering with minimum 10 years of relevant experience\nPreferred Qualifications\nCircuit and system understanding of low power, PPA tradeoffs, PDN design, and power integrity analysis.\nUnderstanding of DDR PHY and DDR interface in a plus: operation, circuits, and silicon characterization.\nCircuit and system understanding of on-die sensors and silicon characterization.\nDigital design and architecture, logic synthesis and timing constraints.\nPVT corners pre-silicon definition and post-silicon validation/correlation.\nExperience with AI flows and methodologies.\nM.Sc. in Electrical Engineering.",
-   "first_seen": "2026-12-02"
   },
   {
    "key": "Apple|200662899",
@@ -784,6 +784,39 @@
    ],
    "description": "At Apple you will continuously push the envelope. You can't just pick off-the-shelf components. Instead, you must get creative and define them. As a member of our team, you will design and build the most advanced mobile display modules, with best-in-class performance, quality, and reliability. Your work will directly impact user experience for hundreds of millions of people.\nAs a Display Electrical Design Engineer, you will drive projects, from concept phase, all the way through engineering builds, and into volume manufacturing. You will work with internal and external teams to ensure a coherent end-to-end solution that challenges the status quo.\nAs a Display Electrical Design Engineer, you will drive display module electrical design requirements for new product introduction, from concept level and initial prototypes to mass production. You will contribute to the overall module architecture including custom silicon requirements and IPs, define validation plans, and manage our vendors to ensure we produce high quality products. You will work together with a world-class cross-functional team to designing exciting new products using state-of-the-art display technology that pushes the envelope of what is possible.\nMinimum Qualifications\nBachelor’s degree and minimum 3 years of relevant industry experience\nExperience with PCB design including component selection, schematic capture, and layout\nExperience using circuit simulation tools such as HSPICE or Spectre\nExperience with prototype IC or PCB bring-up, validation, and failure analysis\nExperience with coding or scripting with Python, Matlab, or similar tools\nPreferred Qualifications\nExperience with module or system design and architecture focused on defining detailed electrical specs to meet high level requirements\nExperience working with cross functional teams on multi-disciplinary HW designs (HW, FW, SW, Mechanical/Thermal, Optical)\nExperience in one or more of: power (DC-DC converters, power management, low power design), analog and mixed-signal circuit design\nExperience in display technology, such as LCD, OLED, DLP, LCOS, e-paper\nExperience with PCB simulations for PDN, SI/PI/crosstalk, and EMI/EMC\nAbility to travel internationally up to 10% of the time",
    "first_seen": "2026-11-01"
+  },
+  {
+   "key": "Apple|200699599",
+   "company": "Apple",
+   "title": "Display Electrical Engineer",
+   "location": "San Francisco Bay Area, California",
+   "req_id": "200699599",
+   "url": "https://jobs.apple.com/en-us/details/200699599-3401/display-electrical-engineer",
+   "posted": "2026-12-15",
+   "ncg_signal": "",
+   "years_mentioned": [
+    3
+   ],
+   "flags": {},
+   "analog_hits": [
+    "analog",
+    "mixed-signal",
+    "LDO",
+    "bandgap",
+    "ADC",
+    "DAC",
+    "PLL",
+    "op-amp",
+    "comparator",
+    "Spectre",
+    "Virtuoso",
+    "power management",
+    "DC-DC",
+    "SerDes",
+    "bring-up"
+   ],
+   "description": "The Display team is looking for a talented Electrical Engineer to lead the development and validation across a variety of Apple products. This role offers an incredible opportunity to work with and learn from extraordinary team members, while contributing on exciting design applications to ensure a coherent end-to-end solution. To be successful, you should be able to thrive in a dynamic, agile, multi-disciplinary, and hands-on environment that values engineering excellence, creativity, and innovation.\nAs a Display Electrical Engineer, you will drive display module electrical design from concept phase, all the way through engineering builds, and into volume manufacturing. All duties will be performed in a multi-functional environment where you will need to collaborate effectively with all the other key teams, such as Optical, Mechanical, Silicon, System, Software, Product Design, as well as external vendors.\nMinimum Qualifications\nHands on circuit knowledge at IC or PCB level, with one or more of the following: Power, e.g. LDO, buck, boost, power management; Analog, e.g. OpAmp, amplifier, comparator, band-gap; Mixed-signal, e.g. ADC, DAC, PLL, SerDes\nExperienced in IC or PCB layout (e.g. Allegro, Virtuoso, Altium, EAGLE, OrCAD, PADS), with knowledge of signal/power integrity and best practices\nProficient with lab equipment and test automation, such as oscilloscope, logic analyzer, SMD soldering & rework, multimeter, electronic load, spectrum analyzer\nExperienced with circuit simulation, e.g. any SPICE variant, ADS, ADE/Spectre, Simulink\nBSEE and a minimum of 3 years relevant industry experience\nPreferred Qualifications\nStrong EE fundamentals, problems solving, and analytical skills\nHands-on experience in implementing designs from scratch, e.g. architectural planning, component selection, prototyping, bring-up / debug / validation\nExperienced with high volume electronics from concept to mass production, including manufacturing support\nFamiliar with common peripheral interface (e.g. LVDS, DisplayPort, I2C, SPI, JTAG, SWD, UART)\nExperienced with mobile platform EE design and integration\nExperienced with digital logic, with one or more of the following: MCU, CPLD, FPGA\nExperienced with scripting language (e.g. Python, MATLAB) to assist hardware development and data analysis\nKnowledge on modern display technologies and experience in optical module development, such as LCD, TFT, OLED, MSEE\nStrong sense of ownership & initiative & details, able to handle tasks comprehensively from start to finish with high standard\nStrong communication and teamwork skills, including presentation\nExperienced in working with oversea teams and vendors\nAbility to travel internationally for up to 10%",
+   "first_seen": "2026-12-15"
   },
   {
    "key": "Apple|200694994",
