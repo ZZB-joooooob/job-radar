@@ -1,39 +1,50 @@
 {
- "run_date": "2026-12-15",
+ "run_date": "2026-12-16",
  "baseline": false,
  "jobs": [
   {
-   "key": "Apple|200699599",
-   "company": "Apple",
-   "title": "Display Electrical Engineer",
-   "location": "San Francisco Bay Area, California",
-   "req_id": "200699599",
-   "url": "https://jobs.apple.com/en-us/details/200699599-3401/display-electrical-engineer",
-   "posted": "2026-12-15",
+   "key": "Analog Devices|R266807",
+   "company": "Analog Devices",
+   "title": "Analog Design Engineering",
+   "location": "US, VT, Colchester",
+   "req_id": "R266807",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-VT-Colchester/Analog-Design-Engineering_R266807",
+   "posted": "2026-12-14",
    "ncg_signal": "",
-   "years_mentioned": [
-    3
+   "years_mentioned": [],
+   "flags": {
+    "us_person_or_pr": "of Defense Trade Controls. As such, applicants for this position – except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through a"
+   },
+   "analog_hits": [
+    "analog",
+    "mixed-signal"
    ],
-   "flags": {},
+   "description": "Come join Analog Devices (ADI) – a place where Innovation meets Impact. For more than 55 years, Analog Devices has been inventing new breakthrough technologies that transform lives. At ADI you will work alongside the brightest minds to collaborate on solving complex problems that matter from autonomous vehicles, drones and factories to augmented reality and remote healthcare.\nADI fosters a culture that focuses on employees through beneficial programs, aligned goals, continuous learning opportunities, and practices that create a more sustainable future.\nAbout Analog Devices\nAnalog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X .\nThe power team in Colchester, Vermont is seeking a talented and motivated Analog Design Engineer to join us in developing next-generation switching regulators. We combine high power, precision, and mixed-signal control, designing best-in-class products. Team members will have the opportunity to work on a wide variety of challenging problems, managing amps one day and microvolts the next.\nEssential Responsibilities:\n- Design and simulate new circuits using industry standard and proprietary tools\n- Communicate design goals and tradeoffs, building consensus with stakeholders\n- Develop layout plans and work with layout engineers\n- Evaluate and debug prototypes using bench equipment\n- Learn from customer feedback to understand their real-world problems\n- Collaborate with cross-functional team members to bring products to market\nMinimum Qualifications:\n- BSEE minimum, MSEE preferred\n- Understanding of the fundamentals of analog circuit design\n- Passion and dedication to take ownership of a project from start to finish\n- Self-directed curiosity and technical rigor\n- Methodical determined problem solving and debug\n- Ability to work effectively in a collaborative team environment\n- Proficiency with Cadence IC design suite\n- Initiative to explore AI/ML techniques and emerging tools\n- Mixed-signal understanding and some comfort with RTL design are helpful\nWhy you will like working at ADI:\n- We place great value on individual judgment.\n- We encourage our employees to explore new ideas and give them the autonomy to determine how to best achieve business goals and objectives.\n- Above all, we recognize that the personal goals of our employees and the company’s goals are closely related and must support each other.\nFor positions requiring access to technical data, Analog Devices, Inc. may have to obtain export licensing approval from the U.S. Department of Commerce - Bureau of Industry and Security and/or the U.S. Department of State - Directorate of Defense Trade Controls. As such, applicants for this position – except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through an export licensing review process.\nAnalog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion, age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy, parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other legally protected group.\nEEO is the Law: Notice of Applicant Rights Under the Law .\nJob Req Type: Graduate Job\nRequired Travel: Yes, 10% of the time\nThe expected wage range for a new hire into this position is $87,188 to $119,906. - Actual wage offered may vary depending on work location , experience, education, training, external market data, internal pay equity, or other bona fide factors.\n- This position qualifies for a discretionary performance-based bonus which is based on personal and company factors.\n- This position includes medical, vision and dental coverage, 401k, paid vacation, holidays, and sick time , and other benefits.",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "key": "Analog Devices|R265312",
+   "company": "Analog Devices",
+   "title": "Associate Mixed Signal Design Engineer",
+   "location": "US, MA, Wilmington; US, NC, Durham",
+   "req_id": "R265312",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Mixed-Signal-Design-Engineer_R265312",
+   "posted": "2026-12-10",
+   "ncg_signal": "Bachelor's degree in Electrical Engineering, Computer Engineering, or a related field. - 0-2 years of relevant experience in mixed-signal design, analog design, digital design, semiconduct",
+   "years_mentioned": [
+    2
+   ],
+   "flags": {
+    "us_person_or_pr": "of Defense Trade Controls. As such, applicants for this position – except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through a"
+   },
    "analog_hits": [
     "analog",
     "mixed-signal",
-    "LDO",
-    "bandgap",
-    "ADC",
-    "DAC",
-    "PLL",
-    "op-amp",
-    "comparator",
-    "Spectre",
-    "Virtuoso",
     "power management",
-    "DC-DC",
-    "SerDes",
-    "bring-up"
+    "data converter"
    ],
-   "description": "The Display team is looking for a talented Electrical Engineer to lead the development and validation across a variety of Apple products. This role offers an incredible opportunity to work with and learn from extraordinary team members, while contributing on exciting design applications to ensure a coherent end-to-end solution. To be successful, you should be able to thrive in a dynamic, agile, multi-disciplinary, and hands-on environment that values engineering excellence, creativity, and innovation.\nAs a Display Electrical Engineer, you will drive display module electrical design from concept phase, all the way through engineering builds, and into volume manufacturing. All duties will be performed in a multi-functional environment where you will need to collaborate effectively with all the other key teams, such as Optical, Mechanical, Silicon, System, Software, Product Design, as well as external vendors.\nMinimum Qualifications\nHands on circuit knowledge at IC or PCB level, with one or more of the following: Power, e.g. LDO, buck, boost, power management; Analog, e.g. OpAmp, amplifier, comparator, band-gap; Mixed-signal, e.g. ADC, DAC, PLL, SerDes\nExperienced in IC or PCB layout (e.g. Allegro, Virtuoso, Altium, EAGLE, OrCAD, PADS), with knowledge of signal/power integrity and best practices\nProficient with lab equipment and test automation, such as oscilloscope, logic analyzer, SMD soldering & rework, multimeter, electronic load, spectrum analyzer\nExperienced with circuit simulation, e.g. any SPICE variant, ADS, ADE/Spectre, Simulink\nBSEE and a minimum of 3 years relevant industry experience\nPreferred Qualifications\nStrong EE fundamentals, problems solving, and analytical skills\nHands-on experience in implementing designs from scratch, e.g. architectural planning, component selection, prototyping, bring-up / debug / validation\nExperienced with high volume electronics from concept to mass production, including manufacturing support\nFamiliar with common peripheral interface (e.g. LVDS, DisplayPort, I2C, SPI, JTAG, SWD, UART)\nExperienced with mobile platform EE design and integration\nExperienced with digital logic, with one or more of the following: MCU, CPLD, FPGA\nExperienced with scripting language (e.g. Python, MATLAB) to assist hardware development and data analysis\nKnowledge on modern display technologies and experience in optical module development, such as LCD, TFT, OLED, MSEE\nStrong sense of ownership & initiative & details, able to handle tasks comprehensively from start to finish with high standard\nStrong communication and teamwork skills, including presentation\nExperienced in working with oversea teams and vendors\nAbility to travel internationally for up to 10%",
-   "first_seen": "2026-12-15"
+   "description": "Come join Analog Devices (ADI) – a place where Innovation meets Impact. For more than 55 years, Analog Devices has been inventing new breakthrough technologies that transform lives. At ADI you will work alongside the brightest minds to collaborate on solving complex problems that matter from autonomous vehicles, drones and factories to augmented reality and remote healthcare.\nADI fosters a culture that focuses on employees through beneficial programs, aligned goals, continuous learning opportunities, and practices that create a more sustainable future.\nAbout Analog Devices\nAnalog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X .\nAbout the Role\nAs a Mixed-Signal Design Engineer, you will contribute to the design, development, and validation of mixed-signal integrated circuits and semiconductor solutions. Working alongside experienced engineers, you will apply both analog and digital design principles to develop innovative products and technologies. You will participate in various stages of the product development lifecycle, including circuit design, simulation, characterization, and silicon validation.\nKey Responsibilities\n- Design, develop, and analyze mixed-signal circuit blocks and subsystems.\n- Perform circuit simulation, modeling, and performance analysis to ensure design objectives are achieved.\n- Participate in schematic design, circuit verification, characterization, and silicon validation activities.\n- Collaborate with analog, digital, layout, product, test, and applications engineering teams throughout the development process.\n- Support the integration of analog and digital circuit blocks into larger system-level solutions.\n- Develop and execute test and characterization plans to evaluate circuit performance.\n- Analyze technical issues and implement solutions to improve performance, reliability, and manufacturability.\n- Create and maintain technical documentation including design specifications, test results, and development reports.\nMust Have Skills\n- Understanding of analog and digital circuit design fundamentals.\n- Knowledge of semiconductor devices, CMOS technologies, and integrated circuit design concepts.\n- Familiarity with circuit simulation, analysis, and verification methodologies.\n- Exposure to industry-standard EDA tools used for integrated circuit development.\n- Strong analytical and problem-solving skills.\n- Effective written and verbal communication skills.\n- Ability to work collaboratively in a cross-functional engineering environment.\nPreferred Education and Experience\n- Bachelor's degree in Electrical Engineering, Computer Engineering, or a related field.\n- 0-2 years of relevant experience in mixed-signal design, analog design, digital design, semiconductor development, or related engineering disciplines.\n- Exposure to mixed-signal circuit design through coursework, internships, research, or professional experience.\n- Familiarity with circuit simulation and design tools such as Cadence, SPICE, MATLAB, or similar platforms.\n- Knowledge of data converters, clocking circuits, power management circuits, sensor interfaces, or other mixed-signal architectures.\n- Experience with laboratory characterization, testing, and silicon validation activities.\n- Understanding of signal integrity, noise analysis, timing analysis, or power optimization concepts.\nFor positions requiring access to technical data, Analog Devices, Inc. may have to obtain export licensing approval from the U.S. Department of Commerce - Bureau of Industry and Security and/or the U.S. Department of State - Directorate of Defense Trade Controls. As such, applicants for this position – except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through an export licensing review process.\nAnalog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion, age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy, parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other legally protected group.\nEEO is the Law: Notice of Applicant Rights Under the Law .\nJob Req Type: Graduate Job\nRequired Travel: Yes, 10% of the time\nThe expected wage range for a new hire into this position is $71,989 to $99,006. - Actual wage offered may vary depending on work location , experience, education, training, external market data, internal pay equity, or other bona fide factors.\n- This position qualifies for a discretionary performance-based bonus which is based on personal and company factors.\n- This position includes medical, vision and dental coverage, 401k, paid vacation, holidays, and sick time , and other benefits.",
+   "first_seen": "2026-10-31"
   }
  ],
  "baseline_jobs": []

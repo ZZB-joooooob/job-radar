@@ -1,14 +1,14 @@
-# Job radar — 2026-12-15
+# Job radar — 2026-12-16
 
-- Open matches: 104
-- New today: 1
-- Closed since last run: 0
+- Open matches: 113
+- New today: 2
+- Closed since last run: 2
 
 | Company | Status | Matched | Seconds |
 |---|---|---|---|
-| Analog Devices | error |  | 450.3 |
-| NVIDIA | error |  | 452.8 |
-| Marvell | error |  | 0.0 |
+| Analog Devices | ok | 10 | 1808.9 |
+| NVIDIA | error |  | 675.4 |
+| Marvell | error |  | 1753.7 |
 | Broadcom | error |  | 0.0 |
 | Micron | error |  | 0.0 |
 | Intel | error |  | 0.0 |
@@ -18,12 +18,13 @@
 | Microchip | error |  | 0.0 |
 | Cadence | error |  | 0.0 |
 | Teledyne FLIR | error |  | 0.0 |
-| Texas Instruments | ok | 16 | 48.2 |
-| Cirrus Logic | ok | 4 | 1.3 |
-| Astera Labs | ok | 1 | 0.8 |
+| Texas Instruments | ok | 16 | 47.7 |
+| Cirrus Logic | ok | 4 | 1.2 |
+| Astera Labs | ok | 1 | 0.9 |
 | Astera Labs (Early Career) | ok | 1 | 0.6 |
-| Apple | ok | 82 | 254.3 |
+| Apple | ok | 81 | 287.9 |
 
 ## New today
 
-- Apple — [Display Electrical Engineer](https://jobs.apple.com/en-us/details/200699599-3401/display-electrical-engineer) — San Francisco Bay Area, California
+- Analog Devices — [Analog Design Engineering](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-VT-Colchester/Analog-Design-Engineering_R266807) — US, VT, Colchester
+- Analog Devices — [Associate Mixed Signal Design Engineer](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Mixed-Signal-Design-Engineer_R265312) — US, MA, Wilmington; US, NC, Durham
