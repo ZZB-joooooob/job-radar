@@ -1,21 +1,4 @@
 {
- "run_date": "2026-12-16",
- "jobs": [
-  {
-   "key": "Analog Devices|R265806",
-   "company": "Analog Devices",
-   "title": "Staff Engineer, Mixed Signal Design",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Staff-Engineer--Mixed-Signal-Design_R265806",
-   "first_seen": "2026-11-01",
-   "last_seen": "2026-11-22"
-  },
-  {
-   "key": "Apple|200696204",
-   "company": "Apple",
-   "title": "RF/Analog/Mixed Signal Engineer",
-   "url": "https://jobs.apple.com/en-us/details/200696204-0836/rf-analog-mixed-signal-engineer",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-15"
-  }
- ]
+ "run_date": "2026-12-17",
+ "jobs": []
 }
