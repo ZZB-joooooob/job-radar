@@ -1,4 +1,29 @@
 {
- "run_date": "2026-12-17",
- "jobs": []
+ "run_date": "2026-12-18",
+ "jobs": [
+  {
+   "key": "Texas Instruments|25011311",
+   "company": "Texas Instruments",
+   "title": "Analog IC Design Engineer",
+   "url": "https://careers.ti.com/job/25011311",
+   "first_seen": "2026-10-31",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "key": "Texas Instruments|25017549",
+   "company": "Texas Instruments",
+   "title": "Career Accelerator Program - Analog Design Engineer - Bachelors",
+   "url": "https://careers.ti.com/job/25017549",
+   "first_seen": "2026-10-31",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "key": "Texas Instruments|25017550",
+   "company": "Texas Instruments",
+   "title": "Career Accelerator Program - Analog Design Engineer - MS/PhD",
+   "url": "https://careers.ti.com/job/25017550",
+   "first_seen": "2026-10-31",
+   "last_seen": "2026-12-17"
+  }
+ ]
 }
