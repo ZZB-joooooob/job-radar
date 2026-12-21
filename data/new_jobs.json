@@ -1,6 +1,36 @@
 {
- "run_date": "2026-12-19",
+ "run_date": "2026-12-20",
  "baseline": false,
- "jobs": [],
+ "jobs": [
+  {
+   "key": "Analog Devices|R267666",
+   "company": "Analog Devices",
+   "title": "Staff Engineer, Analog Design Engineering",
+   "location": "US, VT, Colchester",
+   "req_id": "R267666",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-VT-Colchester/Staff-Engineer--Analog-Design-Engineering_R267666",
+   "posted": "2026-12-17",
+   "ncg_signal": "",
+   "years_mentioned": [
+    12
+   ],
+   "flags": {
+    "us_person_or_pr": "of Defense Trade Controls. As such, applicants for this position – except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through a"
+   },
+   "analog_hits": [
+    "analog",
+    "mixed-signal",
+    "transistor-level",
+    "ADC",
+    "DAC",
+    "PLL",
+    "power management",
+    "regulator",
+    "bring-up"
+   ],
+   "description": "About Analog Devices\nAnalog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X .\nStaff Engineer, Analog Design Engineering\nAbout the Role\nThe High Performance Power team in Colchester, Vermont is seeking a Principal Analog Design Engineer to lead development for our next generation of products. In this role, you will own power IC architecture and development from concept through production, collaborating across engineering disciplines to deliver innovative power-management solutions that push the boundaries of performance, efficiency, and power density. Your work will span multiple business units and directly influence ADI’s leadership in high performance switching voltage regulators.\nKey Responsibilities\n- Lead complex power management IC design projects from concept through production release\n- Define chip architecture for complex switching voltage regulators with precision telemetry systems\n- Design critical power-management analog circuit blocks at the transistor level\n- Drive technical execution across design, layout, verification, applications, test, and product engineering teams\n- Provide technical leadership and mentoring to junior design engineers, developing engineering talent and driving robust design practices\n- Collaborate with cross-functional teams including product definers, process, test, and application engineers to define specifications\n- Interface directly with customers to understand requirements and provide technical solutions as a recognized subject matter expert\nMust Have Skills\n- Technical Leadership: Demonstrated ability owning a complete IC or major subsystem\n- Advanced Analog Circuit Design Expertise : Hands-on transistor-level circuit design of complex analog circuits\n- Proven Track Record : Excellent project execution skills, from definition to design, verification, and silicon bring-up\n- Process Technology Knowledge : Strong understanding of semiconductor device physics and advanced CMOS processes\n- Tool Mastery : Proficiency with Cadence design and verification tools\n- Communication and Influence : Outstanding ability to communicate complex technical concepts clearly and persuasively\nPreferred Education and Experience\n- 12+ years of power/analog/mixed-signal IC design experience, depending on education level\n- Expertise in power IC design including power stage and regulation control loop design\n- Successful power IC product development from concept through high-volume production\n- Expertise in one or more of the following: voltage or current references, linear or switching voltage regulators, ADCs, DACs, PLLs, current sensors, temperature sensors\nWhy You’ll Love Working at ADI\nAt Analog Devices, you'll be part of a collaborative and innovative team that's shaping the future of technology. We offer a supportive environment focused on professional growth, competitive compensation and benefits, work-life balance, and the opportunity to work on cutting-edge projects that make a real impact on the world.\nYour expertise will shape the future of technology, and you’ll be supported by a culture that values continuous advancement and professional growth. Join us and help create the technologies that bridge the physical and digital worlds, making a tangible difference in how people live, work, and connect.\nFor positions requiring access to technical data, Analog Devices, Inc. may have to obtain export licensing approval from the U.S. Department of Commerce - Bureau of Industry and Security and/or the U.S. Department of State - Directorate of Defense Trade Controls. As such, applicants for this position – except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) – may have to go through an export licensing review process.\nAnalog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion, age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy, parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other legally protected group.\nEEO is the Law: Notice of Applicant Rights Under the Law .\nJob Req Type: Experienced\nRequired Travel: Yes, 10% of the time\nShift Type: 1st Shift/Days\nThe expected wage range for a new hire into this position is $131,285 to $190,108. - Actual wage offered may vary depending on work location , experience, education, training, external market data, internal pay equity, or other bona fide factors.\n- This position qualifies for a discretionary performance-based bonus which is based on personal and company factors.\n- This position includes medical, vision and dental coverage, 401k, paid vacation, holidays, and sick time , and other benefits.",
+   "first_seen": "2026-12-20"
+  }
+ ],
  "baseline_jobs": []
 }
