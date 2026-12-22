@@ -1,40 +1,39 @@
 {
- "run_date": "2026-12-20",
+ "run_date": "2026-12-21",
  "companies": {
   "Analog Devices": {
-   "status": "ok",
+   "status": "error",
    "ats": "workday",
-   "raw_results": 656,
-   "matched": 11,
-   "seconds": 912.1
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
+   "seconds": 905.9,
+   "retried": true
   },
   "NVIDIA": {
    "status": "error",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/China-Shenzhen/System-Design-Engineer_JR2029832",
-   "seconds": 1888.9,
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+   "seconds": 450.3,
    "retried": true
   },
   "Marvell": {
-   "status": "ok",
+   "status": "error",
    "ats": "workday",
-   "raw_results": 235,
-   "matched": 2,
-   "seconds": 1109.1,
+   "seconds": 0.0,
+   "detail": "skipped: Workday kept answering 429",
    "retried": true
   },
   "Broadcom": {
    "status": "error",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
-   "seconds": 665.8,
+   "seconds": 0.0,
+   "detail": "skipped: Workday kept answering 429",
    "retried": true
   },
   "Micron": {
    "status": "error",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-   "seconds": 813.2,
+   "seconds": 0.0,
+   "detail": "skipped: Workday kept answering 429",
    "retried": true
   },
   "Intel": {
@@ -89,23 +88,23 @@
   "Texas Instruments": {
    "status": "ok",
    "ats": "oracle",
-   "raw_results": 1060,
+   "raw_results": 1058,
    "matched": 13,
-   "seconds": 43.6
+   "seconds": 46.6
   },
   "Cirrus Logic": {
    "status": "ok",
    "ats": "lever",
    "raw_results": 124,
    "matched": 4,
-   "seconds": 1.8
+   "seconds": 1.2
   },
   "Astera Labs": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 184,
+   "raw_results": 186,
    "matched": 1,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   "Astera Labs (Early Career)": {
    "status": "ok",
@@ -117,9 +116,9 @@
   "Apple": {
    "status": "ok",
    "ats": "apple",
-   "raw_results": 915,
-   "matched": 81,
-   "seconds": 376.1
+   "raw_results": 922,
+   "matched": 82,
+   "seconds": 289.5
   }
  }
 }
