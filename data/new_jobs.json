@@ -1,29 +1,33 @@
 {
- "run_date": "2026-12-21",
+ "run_date": "2026-12-22",
  "baseline": false,
  "jobs": [
   {
-   "key": "Apple|200700972",
+   "key": "Apple|200702270",
    "company": "Apple",
-   "title": "Digital Mixed-Signal Modeling Engineer",
-   "location": "Beaverton, Oregon; Sunnyvale, California",
-   "req_id": "200700972",
-   "url": "https://jobs.apple.com/en-us/details/200700972-0505/digital-mixed-signal-modeling-engineer",
+   "title": "Analog IC Design Engineer",
+   "location": "Cupertino, California",
+   "req_id": "200702270",
+   "url": "https://jobs.apple.com/en-us/details/200702270-0836/analog-ic-design-engineer",
    "posted": "2026-12-22",
    "ncg_signal": "",
-   "years_mentioned": [],
+   "years_mentioned": [
+    3
+   ],
    "flags": {},
    "analog_hits": [
     "analog",
     "mixed-signal",
-    "LDO",
-    "bandgap",
     "ADC",
     "DAC",
-    "PLL"
+    "PLL",
+    "comparator",
+    "switched-capacitor",
+    "VCO",
+    "LNA"
    ],
-   "description": "Imagine what you could do here at Apple! Together we could help craft the next generation of the world’s finest devices. New ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your career, and there's no telling what you could accomplish.\nApple’s growing wireless silicon development team is seeking an exceptional candidate for its modeling and verification team. In this role, you will be modeling & verifying Analog/RF/Mixed-Signal blocks and SOCs using SystemVerilog to create behavioral models, testbenches, checkers and tests. You will build and execute test plans to meet project schedules and quality requirements.\nYou will become part of a hands-on development team that fosters engineering excellence, creativity and innovation. Collaboration across teams is a key component of success at Apple. The right candidate will thrive in that type of environment. You will work with us from Apple's headquarters in Cupertino, California. It's one of the most exciting aspects of the job. Dynamic, smart people and inspiring, innovative technologies are the norm here.\nWill you help us design the next generation of revolutionary Apple products?\nAs a member of the digital mixed-signal modeling team, you’ll play a crucial role in developing behavioral models to verify wireless SoCs. Additionally, you’ll be involved in cutting-edge technology for integrating mixed-signal models onto emulation platforms. Your support will be essential for multiple pre-silicon validation teams to ensure a fully functional first silicon.\nMinimum Qualifications\nMinimum requirement of a bachelors degree.\nSelf-motivated individual contributor with a strong passion for the team’s success.\nHands-on experience in Mixed-Signal Verification and Real Numbered Modeling of Mixed-Signal Systems.\nKnowledge of any of the ubiquitous wireless technologies: WiFi, BT, UWB or radio systems in general.\nKnowledge of basic analog circuits: PLLs, LDOs, Bandgap, ADC/DAC, etc.\nExcellent communication and problem-solving skills.\nPreferred Qualifications\nPh.D. or Master’s with experience in modeling of analog/RF circuits.\nGood understanding of emulation technologies and mixed-signal modeling requirements for synthesis-ready models.\nExperience in modeling with SystemC and/or C/C++.\nExperience in writing scripts in languages such as Perl or Python.\nKnowledge of signal processing using Python or Matlab.\nGood understanding of AMS and wireless circuits/systems.\nExperience with SystemC modeling and high-level synthesis.",
-   "first_seen": "2026-12-21"
+   "description": "Do you love working on challenging problems that no one has solved yet? We have opportunities for talented IC Designers who thrive on working at the cutting edge of technology and advancing the state-of-the-art. As a member of our dynamic group, you will have the rare and rewarding opportunity to craft circuits and systems that go into products that will delight and inspire millions of Apple’s customers.\nWe are hiring analog mixed-signal design engineers at different levels to architect, design and productize integrated circuits and systems focused on ADC/DAC, Analog/RF, Signal Processing and Communication Systems.\nMinimum Qualifications\nStrong knowledge of ADC/DAC and Analog/RF design fundamentals\nDeep understanding of analog circuits and concepts such as amplifiers, filters, switched-capacitor circuits, comparators, noise, nonlinearity, feedback and compensation techniques\nStrong foundation in continuous-time and discrete-time systems, signal processing and communication systems\nWorking knowledge of Matlab / Verilog modeling / C or other programming languages\nStrong device physics knowledge as it applies to analog IC designs\nExperience in using spectrum analyzers, oscilloscopes, signal generators, etc. to validate analog designs\nMasters’ Degree with 3+ years of experience or PhD with various levels of experience\nPreferred Qualifications\nBasic knowledge of building blocks such as mixers, VCOs, PLLs and LNAs is a plus",
+   "first_seen": "2026-12-22"
   }
  ],
  "baseline_jobs": []
