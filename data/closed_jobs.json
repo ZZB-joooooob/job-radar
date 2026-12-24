@@ -1,4 +1,21 @@
 {
- "run_date": "2026-12-22",
- "jobs": []
+ "run_date": "2026-12-23",
+ "jobs": [
+  {
+   "key": "Apple|200688297",
+   "company": "Apple",
+   "title": "RF/Analog Mixed Signal Design Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200688297-3956/rf-analog-mixed-signal-design-engineer",
+   "first_seen": "2026-11-01",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "key": "Apple|200688296",
+   "company": "Apple",
+   "title": "RF/Analog Mixed Signal Design Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200688296-3956/rf-analog-mixed-signal-design-engineer",
+   "first_seen": "2026-11-01",
+   "last_seen": "2026-12-22"
+  }
+ ]
 }

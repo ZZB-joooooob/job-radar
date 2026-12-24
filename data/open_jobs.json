@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-22",
+ "run_date": "2026-12-23",
  "jobs": [
   {
    "key": "Apple|200693797",
@@ -1489,58 +1489,6 @@
    "first_seen": "2026-11-04"
   },
   {
-   "key": "Apple|200688297",
-   "company": "Apple",
-   "title": "RF/Analog Mixed Signal Design Engineer",
-   "location": "Sunnyvale, California",
-   "req_id": "200688297",
-   "url": "https://jobs.apple.com/en-us/details/200688297-3956/rf-analog-mixed-signal-design-engineer",
-   "posted": "2026-10-14",
-   "ncg_signal": "",
-   "years_mentioned": [
-    10
-   ],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "mixed-signal",
-    "transistor-level",
-    "LDO",
-    "bandgap",
-    "PLL",
-    "op-amp",
-    "switched-capacitor",
-    "data converter"
-   ],
-   "description": "Imagine what you could do here at Apple? Together we could help craft the next generation of the world’s finest devices. New ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your career, and there's no telling what you could accomplish. The team is searching for a self-motivating, passionate electrical engineer for the role of AMS Design Engineer. As a team, we will be working on the leading-edge technology nodes to build elite custom analog designs used to connect our world-class products to the physical world as well as enable optimizing their performance. You will become part of a hands-on development team that fosters engineering excellence, creativity and innovation. Collaboration across teams is a key component of success at Apple. Dynamic, smart people and inspiring, innovative technologies are the norm here. Will you help us design the next generation of revolutionary Apple products?\nRF/Analog Mixed Signal Design Engineer will work on transistor level IC design implementation for Apple Silicon in different technology nodes.\nMinimum Qualifications\nBS and a minimum of 10 years of relevant industry experience.\nStrong device physics knowledge as it applies to analog IC design.\nStrong track record of delivering silicon IPs with complete architecture, design, verification and validation experience.\nSolid understanding/experience in bandgaps, bias, opamps, switched-cap circuits,\nLDOs, low power oscillators, PLLs, VGAs, feedback and compensation techniques.\nIn-depth knowledge and analytical understanding of mixed-signal design techniques.\nExperience in understanding top level verification methods incorporating block level schematics and behavioral models.\nExperience in C/Matlab/VerilogA/Python modeling.\nHands-on experience in using spectrum analyzers, oscilloscopes, signal and generators to validate analog designs.\nPreferred Qualifications\nGood knowledge of high precision techniques in presence of device mismatch\nUnderstanding of data converter architectures and design trade-offs.\nExperience in design for ESD compliance and safety.\nExperience in chip integration working with Digital Design and Physical Design teams.\nExperience in ASIC design experience in different application fields.\nExperience in working with production test engineers to produce test plans and design for testability details.",
-   "first_seen": "2026-11-01"
-  },
-  {
-   "key": "Apple|200688296",
-   "company": "Apple",
-   "title": "RF/Analog Mixed Signal Design Engineer",
-   "location": "Sunnyvale, California",
-   "req_id": "200688296",
-   "url": "https://jobs.apple.com/en-us/details/200688296-3956/rf-analog-mixed-signal-design-engineer",
-   "posted": "2026-10-14",
-   "ncg_signal": "",
-   "years_mentioned": [],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "mixed-signal",
-    "transistor-level",
-    "LDO",
-    "bandgap",
-    "PLL",
-    "op-amp",
-    "switched-capacitor",
-    "data converter"
-   ],
-   "description": "Imagine what you could do here at Apple? Together we could help craft the next generation of the world’s finest devices. New ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your career, and there's no telling what you could accomplish. The team is searching for a self-motivating, passionate electrical engineer for the role of AMS Design Engineer. As a team, we will be working on the leading-edge technology nodes to build elite custom analog designs used to connect our world-class products to the physical world as well as enable optimizing their performance. You will become part of a hands-on development team that fosters engineering excellence, creativity and innovation. Collaboration across teams is a key component of success at Apple. Dynamic, smart people and inspiring, innovative technologies are the norm here. Will you help us design the next generation of revolutionary Apple products?\nRF/Analog Mixed Signal Design Engineer will work on transistor level IC design implementation for Apple Silicon in different technology nodes.\nMinimum Qualifications\nMinimum requirement of a bachelors degree.\nStrong device physics knowledge as it applies to analog IC design.\nStrong track record of delivering silicon IPs with complete architecture, design, verification and validation experience.\nPreferred Qualifications\nSolid understanding/experience in bandgaps, bias, opamps, switched-cap circuits, LDOs, low power oscillators, PLLs, VGAs, feedback and compensation techniques.\nIn-depth knowledge and analytical understanding of mixed-signal design techniques.\nExperience in understanding top level verification methods incorporating block level schematics and behavioral models.\nExperience in C/Matlab/VerilogA/Python modeling.\nHands-on experience in using spectrum analyzers, oscilloscopes, and signal generators to validate analog designs.\nGood knowledge of high precision techniques in presence of device mismatch.\nUnderstanding of data converter architectures and design trade-offs.\nExperience in working with production test engineers to produce test plans and design for testability details.",
-   "first_seen": "2026-11-01"
-  },
-  {
    "key": "Apple|200623898",
    "company": "Apple",
    "title": "RFIC Design Engineer",
@@ -2240,6 +2188,31 @@
    ],
    "description": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known for its award-winning culture, which was built on a foundation of inclusion and fairness, meaningful community engagement, and delivering enjoyable employee experiences at every turn. But we couldn’t do it without our extraordinary workforce – and that’s where you come in. Join our team and help us continue to make Cirrus Logic an exceptional place to grow your career! \n\n\nWe are seeking a highly motivated Analog Design Engineer to join a collaborative hardware design team developing high performance analog and mixed signal integrated circuits for advanced consumer and embedded applications. In this role, you will contribute to the design of next generation ICs spanning data converters, power management, amplifiers, and common analog infrastructure implemented in advanced CMOS processes. \n\nYou will participate in the full IC development lifecycle, from concept and architecture through silicon validation and production, while working closely with cross functional teams to deliver robust, manufacturable solutions that integrate easily into customer systems. \n\nResponsibilities:  \n- Design and develop analog and mixed-signal IC blocks from concept through production, including data converters, power management, amplifiers, and supporting circuitry in advanced CMOS processes.\n- Define architectures, perform transistor‑level design, and create behavioral and system models using tools such as Matlab, Verilog‑A, SystemVerilog, and Simulink.\n- Simulate and verify circuit and chip‑level performance using Spectre and mixed‑signal methodologies (analog‑on‑top, digital‑on‑top).\n- Lead or support layout implementation, post‑layout simulation, and performance optimization, ensuring DRC/LVS closure.\n- Perform silicon bring‑up, lab validation, debug, and post‑silicon characterization using standard lab instrumentation.\n- Collaborate with cross‑functional teams including digital, layout, test, and systems engineering to ensure robust, manufacturable designs.\n- Support product validation, characterization, and production test development through debug, analysis, and silicon learning.\n- Contribute to design reviews, technical documentation, and reusable analog infrastructure or platforms.\nRequired Knowledge, Skills, and Experience: \n- Degree in Electrical Engineering, Computer Engineering, or related field:\n- Bachelor’s with 7+ years of relevant IC design experience.\n- Master’s with 5+ years of relevant IC design experience.\n- PhD with 3+ years of relevant IC design experience.\n- Strong foundation in CMOS analog and mixed‑signal IC design.\n- Deep understanding of the analog design flow: architecture, design, integration, verification, and silicon validation.\n- Proficiency with analog modeling and simulation tools (e.g., Matlab, Spectre, Verilog‑A, SystemVerilog).\n- Solid understanding of device physics, noise analysis, stability, and control theory.\n- Hands‑on lab experience with silicon debug and validation.\n- Strong analytical, problem‑solving, and communication skills.\n- Organized, detail‑oriented, and comfortable working in a fast‑paced, collaborative environment.\nPreferred Knowledge, Skills, and Experience:\n- Experience with:\n- Power conversion architectures (inductive and/or capacitive)\n- Delta‑sigma ADCs/DACs and discrete‑time or continuous‑time signal processing\n- Switched‑capacitor circuits, PLLs, LNAs, and audio‑oriented analog blocks\n- System and behavioral modeling\n- Familiarity with reliability topics (ESD, latch‑up, long‑term device stress).\n- Experience across multiple CMOS process nodes and geometry scales.\n- Ability to plan, lead, and review analog subsystem designs.\n#LI-Hybrid\n#LI-TM1\n#HOTT\n\n\nExport control restrictions based upon applicable laws and regulations would prohibit candidates who are nationals of certain embargoed countries from working in this position without Cirrus Logic first obtaining an export license.  Candidates for this role must be able to access technical data without a requirement for an export license. We are unable to sponsor or obtain export licenses for this role.\n \nCirrus Logic strives to select the best qualified applicant for any opening. Different approaches, ideas and points of view are both valued and respected. Employment decisions are made on the basis of job-related criteria without regard to race, color, religion, sex, national origin, age, protected veteran or disabled status, genetic information, or any other classification protected by applicable law. \n",
    "first_seen": "2026-11-01"
+  },
+  {
+   "key": "Cirrus Logic|2e766e5e-0c4b-4357-934d-0e214f4778f5",
+   "company": "Cirrus Logic",
+   "title": "Staff Systems Engineer - Mixed-Signal Audio",
+   "location": "Austin, Texas",
+   "req_id": "2e766e5e-0c4b-4357-934d-0e214f4778f5",
+   "url": "https://jobs.eu.lever.co/cirrus/2e766e5e-0c4b-4357-934d-0e214f4778f5",
+   "posted": "2025-11-10",
+   "ncg_signal": "",
+   "years_mentioned": [
+    5
+   ],
+   "flags": {
+    "no_sponsorship": "must be able to access technical data without a requirement for an export license. We are unable to sponsor or obtain export licenses for this role. Cirrus Logic strives to select the best qualifi",
+    "export_control": "ls and Qualifications - MS in Electrical Engineering with 5+ years of relevant experience Export control restrictions based upon applicable laws and regulations would prohibit candidates who are"
+   },
+   "analog_hits": [
+    "analog",
+    "mixed-signal",
+    "ADC",
+    "DAC"
+   ],
+   "description": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known for its award-winning culture, which was built on a foundation of inclusion and fairness, meaningful community engagement, and delivering enjoyable employee experiences at every turn. But we couldn’t do it without our extraordinary workforce – and that’s where you come in. Join our team and help us continue to make Cirrus Logic an exceptional place to grow your career! \n\n\nYou will be responsible for defining integrated circuits (IC) and solutions for consumer products by translating customer needs into the detailed design and test specifications used to guide the design of the IC. Play a fundamental role in defining next-generation devices for Cirrus Logic's mixed-signal audio business and ensuring that those devices meet customer requirements. This role is highly valued, can receive considerable recognition and will be part of a close-knit, winning team.\n\nKey Responsibilities\n- Collaborate with tier 1 customers and internal engineering teams to define system and performance requirements, feature set, and architecture definition for complex IC designs which may be composed of integrated sub-blocks such as ADCs, DACs, microphone interfaces, amplifiers, general-purpose sensor monitors, Digital Signal Processing (DSP), analog and digital filtering, clocking, analog and digital interfaces, and device-to-device communications\n- Consider all product requirements such as customers' requirements, digital/analog process technologies, packaging options, design/system constraints and trade-offs and propose viable solutions\n- Communicate ideas and specifications to internal and external technical audiences\n- Author, review, and update design specifications and validation test plans\n- Participate in architecture reviews, IC-level design reviews and board-level design reviews with design engineering, applications, validation and product test engineers\n- Perform thorough competitive analysis including lab investigations\n- Participate in industry conferences and forums to ensure device compatibility with adopted standards\n- Travel domestically and internationally approximately 2 – 5 weeks per year to work with customers\n- Autonomously manage contending customer- and project-related priorities\nRequired Skills and Qualifications\n- BS in Electrical Engineering with 5+ years of experience in applications engineering or product definition supporting low power, mixed-signal integrated circuits for audio or non-audio applications in portable electronic products such as smartphones, tablets, music/video players, digital, etc.\nPreferred Skills and Qualifications\n- MS in Electrical Engineering with 5+ years of relevant experience\nExport control restrictions based upon applicable laws and regulations would prohibit candidates who are nationals of certain embargoed countries from working in this position without Cirrus Logic first obtaining an export license.  Candidates for this role must be able to access technical data without a requirement for an export license. We are unable to sponsor or obtain export licenses for this role.\n\nCirrus Logic strives to select the best qualified applicant for any opening. Different approaches, ideas and points of view are both valued and respected. Employment decisions are made on the basis of job-related criteria without regard to race, color, religion, sex, national origin, age, protected veteran or disabled status, genetic information, or any other classification protected by applicable law. \n",
+   "first_seen": "2026-12-23"
   },
   {
    "key": "Texas Instruments|25020321",
