@@ -1,14 +1,14 @@
-# Job radar — 2026-12-23
+# Job radar — 2026-12-24
 
-- Open matches: 101
-- New today: 1
-- Closed since last run: 2
+- Open matches: 111
+- New today: 0
+- Closed since last run: 1
 
 | Company | Status | Matched | Seconds |
 |---|---|---|---|
-| Analog Devices | error |  | 450.2 |
-| NVIDIA | error |  | 450.2 |
-| Marvell | error |  | 0.0 |
+| Analog Devices | ok | 10 | 966.0 |
+| NVIDIA | error |  | 450.3 |
+| Marvell | error |  | 452.9 |
 | Broadcom | error |  | 0.0 |
 | Micron | error |  | 0.0 |
 | Intel | error |  | 0.0 |
@@ -18,12 +18,8 @@
 | Microchip | error |  | 0.0 |
 | Cadence | error |  | 0.0 |
 | Teledyne FLIR | error |  | 0.0 |
-| Texas Instruments | ok | 13 | 46.7 |
-| Cirrus Logic | ok | 5 | 1.3 |
-| Astera Labs | ok | 1 | 0.8 |
+| Texas Instruments | ok | 13 | 45.1 |
+| Cirrus Logic | ok | 5 | 1.1 |
+| Astera Labs | ok | 1 | 0.9 |
 | Astera Labs (Early Career) | ok | 1 | 0.6 |
-| Apple | ok | 81 | 176.5 |
-
-## New today
-
-- Cirrus Logic — [Staff Systems Engineer - Mixed-Signal Audio](https://jobs.eu.lever.co/cirrus/2e766e5e-0c4b-4357-934d-0e214f4778f5) — Austin, Texas
+| Apple | ok | 81 | 325.9 |

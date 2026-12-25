@@ -1,32 +1,6 @@
 {
- "run_date": "2026-12-23",
+ "run_date": "2026-12-24",
  "baseline": false,
- "jobs": [
-  {
-   "key": "Cirrus Logic|2e766e5e-0c4b-4357-934d-0e214f4778f5",
-   "company": "Cirrus Logic",
-   "title": "Staff Systems Engineer - Mixed-Signal Audio",
-   "location": "Austin, Texas",
-   "req_id": "2e766e5e-0c4b-4357-934d-0e214f4778f5",
-   "url": "https://jobs.eu.lever.co/cirrus/2e766e5e-0c4b-4357-934d-0e214f4778f5",
-   "posted": "2025-11-10",
-   "ncg_signal": "",
-   "years_mentioned": [
-    5
-   ],
-   "flags": {
-    "no_sponsorship": "must be able to access technical data without a requirement for an export license. We are unable to sponsor or obtain export licenses for this role. Cirrus Logic strives to select the best qualifi",
-    "export_control": "ls and Qualifications - MS in Electrical Engineering with 5+ years of relevant experience Export control restrictions based upon applicable laws and regulations would prohibit candidates who are"
-   },
-   "analog_hits": [
-    "analog",
-    "mixed-signal",
-    "ADC",
-    "DAC"
-   ],
-   "description": "For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known for its award-winning culture, which was built on a foundation of inclusion and fairness, meaningful community engagement, and delivering enjoyable employee experiences at every turn. But we couldn’t do it without our extraordinary workforce – and that’s where you come in. Join our team and help us continue to make Cirrus Logic an exceptional place to grow your career! \n\n\nYou will be responsible for defining integrated circuits (IC) and solutions for consumer products by translating customer needs into the detailed design and test specifications used to guide the design of the IC. Play a fundamental role in defining next-generation devices for Cirrus Logic's mixed-signal audio business and ensuring that those devices meet customer requirements. This role is highly valued, can receive considerable recognition and will be part of a close-knit, winning team.\n\nKey Responsibilities\n- Collaborate with tier 1 customers and internal engineering teams to define system and performance requirements, feature set, and architecture definition for complex IC designs which may be composed of integrated sub-blocks such as ADCs, DACs, microphone interfaces, amplifiers, general-purpose sensor monitors, Digital Signal Processing (DSP), analog and digital filtering, clocking, analog and digital interfaces, and device-to-device communications\n- Consider all product requirements such as customers' requirements, digital/analog process technologies, packaging options, design/system constraints and trade-offs and propose viable solutions\n- Communicate ideas and specifications to internal and external technical audiences\n- Author, review, and update design specifications and validation test plans\n- Participate in architecture reviews, IC-level design reviews and board-level design reviews with design engineering, applications, validation and product test engineers\n- Perform thorough competitive analysis including lab investigations\n- Participate in industry conferences and forums to ensure device compatibility with adopted standards\n- Travel domestically and internationally approximately 2 – 5 weeks per year to work with customers\n- Autonomously manage contending customer- and project-related priorities\nRequired Skills and Qualifications\n- BS in Electrical Engineering with 5+ years of experience in applications engineering or product definition supporting low power, mixed-signal integrated circuits for audio or non-audio applications in portable electronic products such as smartphones, tablets, music/video players, digital, etc.\nPreferred Skills and Qualifications\n- MS in Electrical Engineering with 5+ years of relevant experience\nExport control restrictions based upon applicable laws and regulations would prohibit candidates who are nationals of certain embargoed countries from working in this position without Cirrus Logic first obtaining an export license.  Candidates for this role must be able to access technical data without a requirement for an export license. We are unable to sponsor or obtain export licenses for this role.\n\nCirrus Logic strives to select the best qualified applicant for any opening. Different approaches, ideas and points of view are both valued and respected. Employment decisions are made on the basis of job-related criteria without regard to race, color, religion, sex, national origin, age, protected veteran or disabled status, genetic information, or any other classification protected by applicable law. \n",
-   "first_seen": "2026-12-23"
-  }
- ],
+ "jobs": [],
  "baseline_jobs": []
 }
