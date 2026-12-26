@@ -1,26 +1,25 @@
 {
- "run_date": "2026-12-24",
+ "run_date": "2026-12-25",
  "companies": {
   "Analog Devices": {
-   "status": "ok",
+   "status": "error",
    "ats": "workday",
-   "raw_results": 636,
-   "matched": 10,
-   "seconds": 966.0,
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
+   "seconds": 450.2,
    "retried": true
   },
   "NVIDIA": {
    "status": "error",
    "ats": "workday",
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "seconds": 450.3,
+   "seconds": 907.9,
    "retried": true
   },
   "Marvell": {
    "status": "error",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
-   "seconds": 452.9,
+   "seconds": 0.0,
+   "detail": "skipped: Workday kept answering 429",
    "retried": true
   },
   "Broadcom": {
@@ -87,11 +86,10 @@
    "retried": true
   },
   "Texas Instruments": {
-   "status": "ok",
+   "status": "blocked_by_robots",
    "ats": "oracle",
-   "raw_results": 1055,
-   "matched": 13,
-   "seconds": 45.1
+   "detail": "robots.txt disallows https://edbz.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX,limit=25,offset=0,keyword=%22analog%22,sortBy=POSTING_DATES_DESC",
+   "seconds": 0.4
   },
   "Cirrus Logic": {
    "status": "ok",
@@ -105,12 +103,12 @@
    "ats": "greenhouse",
    "raw_results": 181,
    "matched": 1,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   "Astera Labs (Early Career)": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 65,
+   "raw_results": 66,
    "matched": 1,
    "seconds": 0.6
   },
@@ -119,7 +117,7 @@
    "ats": "apple",
    "raw_results": 916,
    "matched": 81,
-   "seconds": 325.9
+   "seconds": 339.0
   }
  }
 }
