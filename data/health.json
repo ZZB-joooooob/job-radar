@@ -1,110 +1,100 @@
 {
- "run_date": "2026-12-27",
+ "run_date": "2026-12-28",
  "companies": {
   "Analog Devices": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-   "seconds": 1141.4,
-   "retried": true
+   "detail": "analogdevices.wd1.myworkdayjobs.com answered with a browser check (HTTP 429)",
+   "seconds": 7.5
   },
   "NVIDIA": {
-   "status": "ok",
+   "status": "needs_browser",
    "ats": "workday",
-   "raw_results": 724,
-   "matched": 0,
-   "seconds": 1511.7,
-   "retried": true
+   "seconds": 0.0,
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Marvell": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
-   "seconds": 453.1,
-   "retried": true
+   "seconds": 0.0,
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Broadcom": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
-   "seconds": 673.4,
-   "retried": true
+   "seconds": 0.0,
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Micron": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
    "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
-   "retried": true
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Intel": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
    "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
-   "retried": true
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "NXP": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
    "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
-   "retried": true
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Monolithic Power Systems": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
    "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
-   "retried": true
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Silicon Labs": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
    "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
-   "retried": true
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Microchip": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
    "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
-   "retried": true
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Cadence": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
    "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
-   "retried": true
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Teledyne FLIR": {
-   "status": "error",
+   "status": "needs_browser",
    "ats": "workday",
    "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
-   "retried": true
+   "detail": "not asked: Workday answered with a browser check earlier in this run"
   },
   "Texas Instruments": {
    "status": "ok",
    "ats": "oracle",
-   "raw_results": 1051,
+   "raw_results": 1589,
    "matched": 13,
-   "seconds": 45.3
+   "matched_wide": 58,
+   "seconds": 102.0
   },
   "Cirrus Logic": {
    "status": "ok",
    "ats": "lever",
    "raw_results": 123,
    "matched": 5,
-   "seconds": 1.1
+   "matched_wide": 16,
+   "seconds": 1.3
   },
   "Astera Labs": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 180,
+   "raw_results": 179,
    "matched": 1,
+   "matched_wide": 0,
    "seconds": 0.9
   },
   "Astera Labs (Early Career)": {
@@ -112,14 +102,16 @@
    "ats": "greenhouse",
    "raw_results": 65,
    "matched": 1,
-   "seconds": 0.7
+   "matched_wide": 1,
+   "seconds": 0.6
   },
   "Apple": {
    "status": "ok",
    "ats": "apple",
-   "raw_results": 914,
-   "matched": 80,
-   "seconds": 297.6
+   "raw_results": 1394,
+   "matched": 82,
+   "matched_wide": 46,
+   "seconds": 472.7
   }
  }
 }
