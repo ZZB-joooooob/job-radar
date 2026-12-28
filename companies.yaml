@@ -10,6 +10,10 @@
 # Qualcomm: its Workday search returns nothing publicly and careers.qualcomm.com
 # disallows automated access in robots.txt, so it is left to LinkedIn alerts.
 #
+# Workday: since mid-November 2026 its sites often answer this script with a browser
+# check. The script then leaves every Workday company alone for the day and marks it
+# needs_browser in health.json; the browser sweeps look at those companies instead.
+#
 # Not covered here (their sites only show jobs in a browser): Infineon, Skyworks,
 # Qorvo, Renesas, onsemi, MediaTek, Samsung, AMD, Synopsys, Qualcomm. The evening
 # browser sweep on Zayle's computer and LinkedIn alerts cover these.
@@ -28,7 +32,7 @@
   ats: oracle
   host: https://edbz.fa.us2.oraclecloud.com
   site: CX
-  job_url: https://careers.ti.com/job/{id}
+  job_url: https://careers.ti.com/en/sites/CX/job/{id}/
   max_pages: 8
 
 - name: Analog Devices

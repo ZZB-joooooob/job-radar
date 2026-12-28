@@ -7,12 +7,16 @@ How it behaves
   Oracle Recruiting Cloud) or, for Apple, the job data embedded in its public pages.
 - Reads robots.txt before touching a site and skips anything it disallows.
 - Identifies itself with a plain User-Agent and pauses between requests.
+- When a site answers with a browser check ("Security Check"), it stops asking that
+  site for the day and marks the company needs_browser. It never tries to pass the check.
 - Writes its results to data/ so the daily triage step can read them:
     open_jobs.json    every matching posting that is open today
     new_jobs.json     postings first seen today (all of them on the very first run)
     closed_jobs.json  postings that were open before and disappeared today
     seen.json         memory of every posting ever matched
     health.json       per-company status of today's run
+    wide_jobs.json    a second, wider list: RF, validation, characterization, test,
+                      product and applications roles in Texas and Southern California
     summary.md        short human-readable report
 
 Usage
@@ -41,9 +45,9 @@ DATA = ROOT / "data"
 UA = "job-radar/1.0 (personal job search; runs once a day)"
 UA_TOKEN = "job-radar"
 PAUSE = 0.7          # seconds between requests to the same host
-WORKDAY_PAUSE = 2.5  # seconds between any two Workday requests (all tenants share Workday's limit)
+WORKDAY_PAUSE = 2.5  # seconds between any two Workday requests, whichever the company
 WORKDAY_GAP = 20     # seconds of rest before each Workday company
-RETRY_ROUND_WAIT = 300  # seconds to wait before retrying the companies that failed
+RETRY_ROUND_WAIT = 120  # seconds to wait before retrying the companies that failed
 TIMEOUT = 30
 PAGE = 20            # Workday's maximum page size
 DESC_LIMIT = 8000    # characters of job description kept per posting
@@ -79,6 +83,34 @@ TITLE_EXCLUDE = re.compile(
 STRONG_TITLE = re.compile(
     r"analog|mixed[\s-]*signal|\bams\b|pmic|power management|data converter|"
     r"\badc\b|\bpll\b|serdes|\bldo\b|regulator|dc[\s-]?dc|bandgap",
+    re.I,
+)
+# The wider track: roles next to IC design, kept only in Texas and Southern California.
+WIDE_TERMS = ["RF", "validation engineer", "characterization", "test engineer",
+              "product engineer", "applications engineer"]
+WIDE_INCLUDE = re.compile(
+    r"\brf(?:ic|fe)?\b|radio freq|mm-?wave|millimeter|microwave|antenna|electromagnetic|"
+    r"analog|mixed[\s-]*signal|\bams\b|validation|characteri[sz]ation|post[\s-]?silicon|"
+    r"silicon (?:bring|debug|eval)|\btest (?:development )?engineer|\bproduct (?:test )?engineer|"
+    r"\bapplications? engineer|\bsystems? engineer|failure analysis",
+    re.I,
+)
+WIDE_EXCLUDE = re.compile(
+    r"\bsenior\b|\bsr\b|principal|\blead\b|director|manager|\bmgr\b|fellow|architect|"
+    r"\bintern\b|internship|\bco-?op\b|technician|\bsales\b|marketing|software|firmware|"
+    r"mechanical|thermal|facilit|supply chain|\bprocess\b|equipment|information technology|"
+    r"\bfab\b|data cent(?:er|re)|operator|layout|\bcad\b|supervisor|battery|camera|acoustic|\bsap\b|network",
+    re.I,
+)
+WIDE_CHIP_RE = re.compile(   # the posting has to be about chips or RF hardware
+    r"\brf\b|rfic|s-parameter|spectrum analy[sz]er|network analy[sz]er|noise figure|"
+    r"semiconductor|integrated circuit|silicon|\bate\b|wafer|mixed[\s-]signal|\banalog\b",
+    re.I,
+)
+TX_SOCAL_RE = re.compile(
+    r"\btexas\b|,\s*tx\b|\btx\b|austin|dallas|richardson|\bplano\b|\ballen, t|houston|"
+    r"san diego|irvine|carlsbad|orange county|los angeles|newport beach|aliso viejo|"
+    r"san marcos|culver city|el segundo|torrance|thousand oaks|camarillo|westlake village",
     re.I,
 )
 ANALOG_TERMS = [
@@ -163,6 +195,11 @@ def title_passes(title: str) -> bool:
     return bool(TITLE_INCLUDE.search(title)) and not TITLE_EXCLUDE.search(title)
 
 
+def wide_passes(title: str, locations: list[str]) -> bool:
+    return bool(WIDE_INCLUDE.search(title)) and not WIDE_EXCLUDE.search(title) and any(
+        TX_SOCAL_RE.search(loc or "") for loc in locations)
+
+
 def is_us(locations: list[str], country: str = "") -> bool | None:
     """True / False when the location is clearly (non-)US, None when unclear."""
     if country:
@@ -203,11 +240,19 @@ def snippet(text: str, m: re.Match, width: int = 90) -> str:
 
 
 def build_job(c: dict, title: str, location: str, req_id: str, url: str,
-              desc: str, posted: str) -> dict | None:
-    """Return a job record, or None when the posting is not analog-flavoured enough."""
+              desc: str, posted: str, design: bool = True) -> dict | None:
+    """Return a job record, or None when the posting fits neither track.
+
+    tracks: "design" = analog / mixed-signal design (the original list);
+            "wide"   = RF, validation, test, product, applications in TX / Southern CA."""
     text = f"{title}\n{desc}"
     hits = [name for name, pat in ANALOG_RE if pat.search(text)]
-    if not STRONG_TITLE.search(title) and len(hits) < 3:
+    tracks = []
+    if design and (STRONG_TITLE.search(title) or len(hits) >= 3):
+        tracks.append("design")
+    if wide_passes(title, [location]) and WIDE_CHIP_RE.search(text):
+        tracks.append("wide")
+    if not tracks:
         return None
     flags = {}
     for name, pat in FLAG_RE.items():
@@ -229,6 +274,7 @@ def build_job(c: dict, title: str, location: str, req_id: str, url: str,
         "years_mentioned": years,
         "flags": flags,
         "analog_hits": hits,
+        "tracks": tracks,
         "description": desc[:DESC_LIMIT],
     }
 
@@ -243,6 +289,16 @@ _robots: dict[str, urllib.robotparser.RobotFileParser] = {}
 
 class Blocked(Exception):
     """robots.txt disallows the request."""
+
+
+class NeedsBrowser(Exception):
+    """The site wants visitors to pass a browser check. Not retried, not worked around."""
+
+
+def browser_check(r: requests.Response) -> bool:
+    """Cloudflare's "Security Check" page. It can arrive as 403, 429 or 503."""
+    return (r.headers.get("cf-mitigated", "").lower() == "challenge"
+            or (r.status_code in (403, 429, 503) and "_cf_chl_opt" in r.text[:20000]))
 
 
 def _throttle(url: str) -> None:
@@ -265,8 +321,10 @@ def robots_for(base: str) -> urllib.robotparser.RobotFileParser:
         _throttle(base)
         r = SESSION.get(base + "/robots.txt", timeout=TIMEOUT,
                         headers={"Accept": "text/plain,*/*"})
-        if r.status_code in (401, 403) or r.status_code >= 500:
-            rp.disallow_all = True
+        if browser_check(r):
+            raise NeedsBrowser(f"{base} answered with a browser check")
+        if r.status_code in (401, 403, 429) or r.status_code >= 500:
+            rp.disallow_all = True       # cannot read the rules: stay out
         elif r.status_code >= 400:
             rp.allow_all = True          # no robots.txt: no restrictions
         else:
@@ -285,7 +343,7 @@ def allowed(url: str) -> bool:
 def request(method: str, url: str, **kw) -> requests.Response:
     if not allowed(url):
         raise Blocked(f"robots.txt disallows {url}")
-    attempts = 5
+    attempts = 4
     for attempt in range(attempts):
         _throttle(url)
         try:
@@ -295,8 +353,11 @@ def request(method: str, url: str, **kw) -> requests.Response:
                 raise
             time.sleep(5 * (attempt + 1))
             continue
+        if browser_check(r):
+            raise NeedsBrowser(f"{urllib.parse.urlsplit(url).netloc} answered with a "
+                               f"browser check (HTTP {r.status_code})")
         if r.status_code in (429, 500, 502, 503, 504) and attempt < attempts - 1:
-            # back off longer each time: 30, 60, 120, 240 s, or what Retry-After asks (max 300)
+            # back off longer each time: 30, 60, 120 s, or what Retry-After asks (max 300)
             wait = 30 * 2 ** attempt
             ra = r.headers.get("Retry-After", "")
             if ra.isdigit():
@@ -309,6 +370,15 @@ def request(method: str, url: str, **kw) -> requests.Response:
 
 
 # ---------------------------------------------------------------- sources
+
+def searches(c: dict):
+    """(search word, page limit) pairs: the company's own words, then the wider track's."""
+    pages = c.get("max_pages", 5)
+    for term in c.get("terms") or DEFAULT_TERMS:
+        yield term, pages
+    for term in WIDE_TERMS:
+        yield term, min(pages, 4)
+
 
 def workday_us_facet(api: str) -> tuple[str, str] | None:
     data = request("POST", api, json={"appliedFacets": {}, "limit": 1, "offset": 0,
@@ -339,9 +409,9 @@ def workday(c: dict) -> tuple[int, list[dict]]:
     def search(facets: dict) -> tuple[dict[str, dict], int]:
         found: dict[str, dict] = {}
         raw = 0
-        for term in c.get("terms") or DEFAULT_TERMS:
+        for term, pages in searches(c):
             total = None
-            for page in range(c.get("max_pages", 5)):
+            for page in range(pages):
                 body = {"appliedFacets": facets, "limit": PAGE, "offset": page * PAGE,
                         "searchText": term}
                 data = request("POST", api, json=body).json()
@@ -364,7 +434,10 @@ def workday(c: dict) -> tuple[int, list[dict]]:
     jobs = []
     for path, p in found.items():
         title = p.get("title", "")
-        if not title_passes(title):
+        design = title_passes(title)
+        # the list says "2 Locations" for some postings; the path still names the first one
+        if not design and not wide_passes(
+                title, [p.get("locationsText") or "", path.replace("-", " ")]):
             continue
         info = request("GET", base + path).json().get("jobPostingInfo") or {}
         locs = [info.get("location") or p.get("locationsText") or ""]
@@ -379,7 +452,7 @@ def workday(c: dict) -> tuple[int, list[dict]]:
         url = info.get("externalUrl") or f"{host}/{c['site']}{path}"
         job = build_job(c, title, "; ".join(loc for loc in locs if loc), req, url,
                         html_to_text(info.get("jobDescription", "")),
-                        info.get("startDate") or p.get("postedOn", ""))
+                        info.get("startDate") or p.get("postedOn", ""), design)
         if job:
             jobs.append(job)
     return raw, jobs
@@ -392,12 +465,13 @@ def greenhouse(c: dict) -> tuple[int, list[dict]]:
     for p in posts:
         title = p.get("title", "")
         loc = (p.get("location") or {}).get("name", "")
-        if not title_passes(title) or is_us([loc]) is False:
+        design = title_passes(title)
+        if not (design or wide_passes(title, [loc])) or is_us([loc]) is False:
             continue
         desc = html_to_text(html.unescape(p.get("content", "")))
         req = str(p.get("requisition_id") or p.get("id") or "")
         job = build_job(c, title, loc, req, p.get("absolute_url", ""), desc,
-                        (p.get("updated_at") or "")[:10])
+                        (p.get("updated_at") or "")[:10], design)
         if job:
             jobs.append(job)
     return len(posts), jobs
@@ -411,7 +485,8 @@ def lever(c: dict) -> tuple[int, list[dict]]:
         title = p.get("text", "")
         cats = p.get("categories") or {}
         locs = cats.get("allLocations") or [cats.get("location", "")]
-        if not title_passes(title) or is_us(locs) is False:
+        design = title_passes(title)
+        if not (design or wide_passes(title, locs)) or is_us(locs) is False:
             continue
         parts = [p.get("descriptionPlain", "")]
         for block in p.get("lists") or []:
@@ -421,7 +496,7 @@ def lever(c: dict) -> tuple[int, list[dict]]:
         posted = (dt.datetime.fromtimestamp(created / 1000, dt.timezone.utc).date().isoformat()
                   if created else "")
         job = build_job(c, title, "; ".join(locs), p.get("id", ""), p.get("hostedUrl", ""),
-                        "\n".join(x for x in parts if x), posted)
+                        "\n".join(x for x in parts if x), posted, design)
         if job:
             jobs.append(job)
     return len(posts), jobs
@@ -433,8 +508,8 @@ def oracle(c: dict) -> tuple[int, list[dict]]:
     api = f"{host}/hcmRestApi/resources/latest"
     found: dict[str, dict] = {}
     raw = 0
-    for term in c.get("terms") or DEFAULT_TERMS:
-        for page in range(c.get("max_pages", 5)):
+    for term, pages in searches(c):
+        for page in range(pages):
             finder = (f"findReqs;siteNumber={site},limit=25,offset={page * 25},"
                       f"keyword=\"{term}\",sortBy=POSTING_DATES_DESC")
             url = (f"{api}/recruitingCEJobRequisitions?onlyData=true"
@@ -455,7 +530,9 @@ def oracle(c: dict) -> tuple[int, list[dict]]:
         locs = [r.get("PrimaryLocation", "")]
         locs += [s.get("Name", "") for s in r.get("secondaryLocations") or []]
         country = "United States" if r.get("PrimaryLocationCountry") == "US" else ""
-        if not title_passes(title) or (not country and is_us(locs) is not True):
+        design = title_passes(title)
+        if not (design or wide_passes(title, locs)) or (
+                not country and is_us(locs) is not True):
             continue
         finder = f"ById;Id=\"{rid}\",siteNumber={site}"
         url = (f"{api}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true"
@@ -467,7 +544,7 @@ def oracle(c: dict) -> tuple[int, list[dict]]:
             "ExternalQualificationsStr", "CorporateDescriptionStr") if d.get(k))
         job_url = c.get("job_url", f"{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{{id}}")
         job = build_job(c, title, "; ".join(x for x in locs if x), rid,
-                        job_url.format(id=rid), desc, (r.get("PostedDate") or "")[:10])
+                        job_url.format(id=rid), desc, (r.get("PostedDate") or "")[:10], design)
         if job:
             jobs.append(job)
     return raw, jobs
@@ -563,8 +640,8 @@ def apple(c: dict) -> tuple[int, list[dict]]:
     """jobs.apple.com: keyword search pages (US only), then each posting's page."""
     found: dict[str, dict] = {}
     raw = 0
-    for term in c.get("terms") or DEFAULT_TERMS:
-        for page in range(1, c.get("max_pages", 5) + 1):
+    for term, pages in searches(c):
+        for page in range(1, pages + 1):
             query = urllib.parse.urlencode({"key": term, "location": "united-states-USA",
                                             "sort": "newest", "page": page})
             s = _apple_data(f"{APPLE}/en-us/search?{query}").get("search") or {}
@@ -587,7 +664,10 @@ def apple(c: dict) -> tuple[int, list[dict]]:
         check = title
         if c.get("allow_ams_dv") and AMS_TITLE.search(title):
             check = DV_WORDS.sub(" ", title)
-        if not title_passes(check):
+        design = title_passes(check)
+        names = [f"{x.get('name') or x.get('city') or ''}, {x.get('stateProvince') or ''}"
+                 for x in p.get("locations") or []]
+        if not (design or wide_passes(title, names)):
             continue
         number = p.get("reqId") or p.get("id") or pid
         url = f"{APPLE}/en-us/details/{number}/{p.get('transformedPostingTitle') or ''}".rstrip("/")
@@ -603,7 +683,8 @@ def apple(c: dict) -> tuple[int, list[dict]]:
             parts.append("Preferred Qualifications\n" + d["preferredQualifications"])
         desc = _plain("\n\n".join(x for x in parts if x))
         posted = (d.get("postDateInGMT") or p.get("postDateInGMT") or "")[:10]
-        job = build_job(c, title, "; ".join(x for x in locs if x), pid, url, desc, posted)
+        job = build_job(c, title, "; ".join(x for x in locs if x), pid, url, desc, posted,
+                        design)
         if job:
             jobs.append(job)
     return raw, jobs
@@ -619,6 +700,26 @@ def write_json(path: Path, obj) -> None:
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def write_wide(jobs: list[dict], ok: set[str], today: str) -> None:
+    """data/wide_jobs.json: every open posting of the wider track, with first_seen.
+
+    A company that was not checked today keeps its postings from the last good check
+    (see last_checked), so one bad day does not look like everything closed."""
+    path = DATA / "wide_jobs.json"
+    old = {j["key"]: j for j in json.loads(path.read_text("utf-8"))["jobs"]} if path.exists() else {}
+    now = {}
+    for j in jobs:
+        now[j["key"]] = {**j, "first_seen": old.get(j["key"], {}).get("first_seen", today),
+                         "last_checked": today}
+    closed = [{f: j.get(f) for f in ("key", "company", "title", "url", "first_seen")}
+              for k, j in old.items() if j["company"] in ok and k not in now]
+    for k, j in old.items():
+        if j["company"] not in ok:
+            now.setdefault(k, j)
+    write_json(path, {"run_date": today, "closed_today": closed,
+                      "jobs": sorted(now.values(), key=lambda j: (j["company"], j["title"]))})
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="run one company by name and print results")
@@ -632,30 +733,33 @@ def main() -> int:
             return 2
 
     today = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
-    open_jobs: dict[str, dict] = {}
+    found: dict[str, dict] = {}       # both tracks
     health: dict[str, dict] = {}
 
-    wd_429_streak = 0   # Workday companies in a row that ended on 429
+    workday_closed = ""   # why Workday is left alone for the rest of this run
 
     def run_one(c: dict, retry: bool = False) -> None:
-        nonlocal wd_429_streak
+        nonlocal workday_closed
         if c["ats"] == "workday":
-            if wd_429_streak >= 2:
-                # Workday keeps refusing: don't spend the run waiting, try again in the retry round
-                health[c["name"]] = {"status": "error", "ats": c["ats"], "seconds": 0.0,
-                                     "detail": "skipped: Workday kept answering 429"}
-                if retry:
-                    health[c["name"]]["retried"] = True
+            if workday_closed:
+                health[c["name"]] = {"status": "needs_browser", "ats": c["ats"], "seconds": 0.0,
+                                     "detail": f"not asked: {workday_closed}"}
                 print(c["name"], json.dumps(health[c["name"]], ensure_ascii=False), flush=True)
                 return
-            time.sleep(WORKDAY_GAP)      # let Workday's limit recover between companies
+            time.sleep(WORKDAY_GAP)
         t0 = time.monotonic()
         try:
             raw, jobs = FETCHERS[c["ats"]](c)
             health[c["name"]] = {"status": "ok", "ats": c["ats"], "raw_results": raw,
-                                 "matched": len(jobs)}
+                                 "matched": sum("design" in j["tracks"] for j in jobs),
+                                 "matched_wide": sum("wide" in j["tracks"] for j in jobs)}
             for j in jobs:
-                open_jobs.setdefault(j["key"], j)
+                found.setdefault(j["key"], j)
+        except NeedsBrowser as e:
+            health[c["name"]] = {"status": "needs_browser", "ats": c["ats"],
+                                 "detail": str(e)[:300]}
+            if c["ats"] == "workday":   # one platform, one check: leave all of it alone today
+                workday_closed = "Workday answered with a browser check earlier in this run"
         except Blocked as e:
             health[c["name"]] = {"status": "blocked_by_robots", "ats": c["ats"],
                                  "detail": str(e)[:300]}
@@ -663,30 +767,28 @@ def main() -> int:
             health[c["name"]] = {"status": "error", "ats": c["ats"],
                                  "detail": f"{type(e).__name__}: {e}"[:300]}
         health[c["name"]]["seconds"] = round(time.monotonic() - t0, 1)
-        if c["ats"] == "workday":
-            wd_429_streak = wd_429_streak + 1 if "429" in health[c["name"]].get("detail", "") else 0
         if retry:
             health[c["name"]]["retried"] = True
         print(c["name"], json.dumps(health[c["name"]], ensure_ascii=False), flush=True)
 
-    # Workday first, while its limit is fresh; Apple (slowest) last
+    # Apple (slowest) last
     order = {"workday": 0, "apple": 2}
     companies = sorted(companies, key=lambda c: order.get(c["ats"], 1))
     for c in companies:
         run_one(c)
 
-    # one more round, after a rest, for companies that failed (not for robots.txt blocks)
+    # one more round, after a rest, for companies that failed
+    # (not for robots.txt blocks or browser checks)
     failed = [c for c in companies if health[c["name"]]["status"] == "error"]
     if failed and not args.only:
         print(f"retrying {len(failed)} companies in {RETRY_ROUND_WAIT}s", flush=True)
         time.sleep(RETRY_ROUND_WAIT)
-        wd_429_streak = 0
         for c in failed:
             run_one(c, retry=True)
 
     if args.only:
-        for j in open_jobs.values():
-            print(f"- {j['title']} | {j['location']} | {j['req_id']} | {j['url']}")
+        for j in found.values():
+            print(f"- [{'+'.join(j['tracks'])}] {j['title']} | {j['location']} | {j['req_id']} | {j['url']}")
         return 0
 
     DATA.mkdir(exist_ok=True)
@@ -694,6 +796,8 @@ def main() -> int:
     baseline = not seen_path.exists()
     seen: dict[str, dict] = {} if baseline else json.loads(seen_path.read_text("utf-8"))
     ok = {name for name, h in health.items() if h["status"] == "ok"}
+    open_jobs = {k: j for k, j in found.items() if "design" in j["tracks"]}
+    write_wide([j for j in found.values() if "wide" in j["tracks"]], ok, today)
 
     # A company seen for the first time (newly added, or failing until now) is a
     # baseline for that company: record its postings, but do not report them as new.

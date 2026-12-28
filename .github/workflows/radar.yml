@@ -2,8 +2,9 @@ name: radar
 
 on:
   schedule:
-    # 23:30 UTC = 3:30 pm PST / 4:30 pm PDT, ahead of the 5:40 pm triage
-    - cron: "30 23 * * *"
+    # 17:07 UTC = 9:07 am PST / 10:07 am PDT. GitHub often starts scheduled runs hours
+    # late, and the results have to be here before the 5:40 pm triage the same day.
+    - cron: "7 17 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -23,7 +24,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
