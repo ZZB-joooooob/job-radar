@@ -1,4 +1,13 @@
 {
- "run_date": "2026-12-26",
- "jobs": []
+ "run_date": "2026-12-27",
+ "jobs": [
+  {
+   "key": "Apple|200702270",
+   "company": "Apple",
+   "title": "Analog IC Design Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200702270-0836/analog-ic-design-engineer",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26"
+  }
+ ]
 }

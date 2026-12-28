@@ -1,32 +1,33 @@
 {
- "run_date": "2026-12-26",
+ "run_date": "2026-12-27",
  "companies": {
   "Analog Devices": {
    "status": "error",
    "ats": "workday",
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-   "seconds": 488.2,
+   "seconds": 1141.4,
    "retried": true
   },
   "NVIDIA": {
-   "status": "error",
+   "status": "ok",
    "ats": "workday",
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "seconds": 450.8,
+   "raw_results": 724,
+   "matched": 0,
+   "seconds": 1511.7,
    "retried": true
   },
   "Marvell": {
    "status": "error",
    "ats": "workday",
-   "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+   "seconds": 453.1,
    "retried": true
   },
   "Broadcom": {
    "status": "error",
    "ats": "workday",
-   "seconds": 0.0,
-   "detail": "skipped: Workday kept answering 429",
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+   "seconds": 673.4,
    "retried": true
   },
   "Micron": {
@@ -90,7 +91,7 @@
    "ats": "oracle",
    "raw_results": 1051,
    "matched": 13,
-   "seconds": 43.2
+   "seconds": 45.3
   },
   "Cirrus Logic": {
    "status": "ok",
@@ -102,23 +103,23 @@
   "Astera Labs": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 181,
+   "raw_results": 180,
    "matched": 1,
-   "seconds": 0.8
+   "seconds": 0.9
   },
   "Astera Labs (Early Career)": {
    "status": "ok",
    "ats": "greenhouse",
    "raw_results": 65,
    "matched": 1,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   "Apple": {
    "status": "ok",
    "ats": "apple",
-   "raw_results": 916,
-   "matched": 81,
-   "seconds": 342.1
+   "raw_results": 914,
+   "matched": 80,
+   "seconds": 297.6
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-26",
+ "run_date": "2026-12-27",
  "jobs": [
   {
    "key": "Apple|200693797",
@@ -52,33 +52,6 @@
    ],
    "description": "At Apple, we work every single day to craft products that enrich people’s lives. Do you love working on challenges that no one has solved yet? Do you like changing the game? We have an opportunity for a visionary and uncommonly talented IC Designer. As a member of our dynamic group, you will have the rare and rewarding opportunity to craft upcoming products that will delight and inspire millions of Apple’s customers every single day.\nIn this role, the key responsibilities are the following: Involved in specifications of analog portions of IC. Behavioral modeling to validate architectures. Transistor-level feasibility studies for various blocks in ADC/DAC. Crafting blocks and documenting design towards formal design reviews. Drive mask design to implement layout view of designs. Top-level simulations to validate top-level integration. Defining production/bench-level test-plans. Taking lab measurements to validate analog designs. Driving/reviewing yield/lab test results to drive bug fixes. Design for ESD compliance.\nMinimum Qualifications\nBS and a minimum of 10 years relevant industry experience.\nPreferred Qualifications\nDo you have a proven track record of taking chips to production in the following areas?\nDeep knowledge of ADC/DAC architectures and knowing which are suitable for given applications\nDeep knowledge of band-gaps, bias, op-amps, switched-cap circuits, LDOs, feedback and compensation techniques\nProven expertise in the following areas:\nSignificant knowledge of low noise design techniques\nSignificant knowledge of high precision techniques in presence of device mismatch\nExperience in C / Matlab / Verilog modeling\nStrong device physics knowledge as it applies to analog IC designs\nProven working experience in using spectrum analyzers, oscilloscopes, signal generators, etc. to validate analog designs\nExtensive experience working with production test engineers to firm up test plans and design for testability details",
    "first_seen": "2026-11-30"
-  },
-  {
-   "key": "Apple|200702270",
-   "company": "Apple",
-   "title": "Analog IC Design Engineer",
-   "location": "Cupertino, California",
-   "req_id": "200702270",
-   "url": "https://jobs.apple.com/en-us/details/200702270-0836/analog-ic-design-engineer",
-   "posted": "2026-12-22",
-   "ncg_signal": "",
-   "years_mentioned": [
-    3
-   ],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "mixed-signal",
-    "ADC",
-    "DAC",
-    "PLL",
-    "comparator",
-    "switched-capacitor",
-    "VCO",
-    "LNA"
-   ],
-   "description": "Do you love working on challenging problems that no one has solved yet? We have opportunities for talented IC Designers who thrive on working at the cutting edge of technology and advancing the state-of-the-art. As a member of our dynamic group, you will have the rare and rewarding opportunity to craft circuits and systems that go into products that will delight and inspire millions of Apple’s customers.\nWe are hiring analog mixed-signal design engineers at different levels to architect, design and productize integrated circuits and systems focused on ADC/DAC, Analog/RF, Signal Processing and Communication Systems.\nMinimum Qualifications\nStrong knowledge of ADC/DAC and Analog/RF design fundamentals\nDeep understanding of analog circuits and concepts such as amplifiers, filters, switched-capacitor circuits, comparators, noise, nonlinearity, feedback and compensation techniques\nStrong foundation in continuous-time and discrete-time systems, signal processing and communication systems\nWorking knowledge of Matlab / Verilog modeling / C or other programming languages\nStrong device physics knowledge as it applies to analog IC designs\nExperience in using spectrum analyzers, oscilloscopes, signal generators, etc. to validate analog designs\nMasters’ Degree with 3+ years of experience or PhD with various levels of experience\nPreferred Qualifications\nBasic knowledge of building blocks such as mixers, VCOs, PLLs and LNAs is a plus",
-   "first_seen": "2026-12-22"
   },
   {
    "key": "Apple|200695964",
