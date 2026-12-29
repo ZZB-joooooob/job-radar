@@ -1,53 +1,6 @@
 {
- "run_date": "2026-12-28",
+ "run_date": "2026-12-29",
  "baseline": false,
- "jobs": [
-  {
-   "key": "Apple|200699159",
-   "company": "Apple",
-   "title": "Hardware System Design Engineer - Apple Vision Pro",
-   "location": "San Diego, California",
-   "req_id": "200699159",
-   "url": "https://jobs.apple.com/en-us/details/200699159-3543/hardware-system-design-engineer-apple-vision-pro",
-   "posted": "2026-12-11",
-   "ncg_signal": "",
-   "years_mentioned": [],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "power management",
-    "DC-DC",
-    "bring-up"
-   ],
-   "tracks": [
-    "design"
-   ],
-   "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\nApple Vision Pro is a revolutionary spatial computer that seamlessly blends digital content with your physical space. It will allow us to do the things we love in ways never before possible — all while staying connected to the people around us.\nUpon joining our team as a Hardware System Design Engineer, you will be directly applying your engineering expertise and working with many cross-functional teams to realize products that consumers will love! We collaborate with a large number of groups to bring a product from concept to mass production.\n- Our goal is to help define exciting product features that will touch our customers. Therefore you’ll have the ability to solve challenging engineering problems by selecting components, designing schematics, directing layout, and bringing up/ debugging circuits in the lab.\n- You will work along side partner teams to realize prototypes to aid in product definition and user testing.\n- You will have access to state of the art test equipment in labs to perform characterization of your circuits. You will also be able to define test criteria and execute these test plans on functional prototypes to demonstrate the robustness of your designs.\n- You will work with a distributed team across multiple Apple sites.\n- Some domestic & international travels will be required.\nThis role requires excellent interpersonal skills and proactive collaboration. You are curious minded and action oriented, always seeking to learn while offering your expertise to teach and help others.\nMinimum Qualifications\nStrong Electrical Engineering fundamentals.\n3+ years hardware development engineering in a team environment.\nExperience with schematic capture & layout review.\nExperience in prototyping, bring-up, debug and validation.\nBachelors or Master’s degree in Electrical Engineering or equivalent.\nPreferred Qualifications\nExperience designing high volume products from beginning to end with contract manufacturers.\nExperience as a technical lead and/or mentoring team members.\nAbility to understand and identify product tradeoffs (power, performance, etc.) and optimize designs to meet requirements.\nWorking knowledge of embedded systems with focus on meeting tight constraints (i.e. power, size).\nKnowledge in one or more of the following areas: CPU/SOC, power(DC-DC converters, battery, power management, low power design), analog circuits, wireless systems, sensor design and integration.\nExperience working with mechanical design and software development teams.\nExperience with high speed and low speed digital interfaces.\nExperience in electrical CAD tools, such as Cadence Concept and Allegro.\nExcellent written skills for clear reporting of data analysis and conclusions.",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "key": "Apple|200697821",
-   "company": "Apple",
-   "title": "Hardware System Design Engineer - Apple Vision Pro",
-   "location": "San Jose, California",
-   "req_id": "200697821",
-   "url": "https://jobs.apple.com/en-us/details/200697821-3749/hardware-system-design-engineer-apple-vision-pro",
-   "posted": "2026-12-03",
-   "ncg_signal": "",
-   "years_mentioned": [],
-   "flags": {},
-   "analog_hits": [
-    "analog",
-    "power management",
-    "DC-DC",
-    "bring-up"
-   ],
-   "tracks": [
-    "design"
-   ],
-   "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something.\nApple Vision Pro is a revolutionary spatial computer that seamlessly blends digital content with your physical space. It will allow us to do the things we love in ways never before possible — all while staying connected to the people around us.\nUpon joining our team as a Hardware System Design Engineer, you will be directly applying your engineering expertise and working with many cross-functional teams to realize products that consumers will love! We collaborate with a large number of groups to bring a product from concept to mass production.\n- Our goal is to help define exciting product features that will touch our customers. Therefore you’ll have the ability to solve challenging engineering problems by selecting components, designing schematics, directing layout, and bringing up/ debugging circuits in the lab.\n- You will work along side partner teams to realize prototypes to aid in product definition and user testing.\n- You will have access to state of the art test equipment in labs to perform characterization of your circuits. You will also be able to define test criteria and execute these test plans on functional prototypes to demonstrate the robustness of your designs.\n- You will work with a distributed team across multiple Apple sites.\n- Some domestic & international travels will be required.\nThis role requires excellent interpersonal skills and proactive collaboration. You are curious minded and action oriented, always seeking to learn while offering your expertise to teach and help others.\nMinimum Qualifications\nStrong Electrical Engineering fundamentals.\n3+ years hardware development engineering in a team environment.\nExperience with schematic capture & layout review.\nExperience in prototyping, bring-up, debug and validation.\nBachelors or Master’s degree in Electrical Engineering or equivalent.\nPreferred Qualifications\nExperience designing high volume products from beginning to end with contract manufacturers.\nExperience as a technical lead and/or mentoring team members.\nAbility to understand and identify product tradeoffs (power, performance, etc.) and optimize designs to meet requirements.\nWorking knowledge of embedded systems with focus on meeting tight constraints (i.e. power, size).\nKnowledge in one or more of the following areas: CPU/SOC, power(DC-DC converters, battery, power management, low power design), analog circuits, wireless systems, sensor design and integration.\nExperience working with mechanical design and software development teams.\nExperience with high speed and low speed digital interfaces.\nExperience in electrical CAD tools, such as Cadence Concept and Allegro.\nExcellent written skills for clear reporting of data analysis and conclusions.",
-   "first_seen": "2026-12-28"
-  }
- ],
+ "jobs": [],
  "baseline_jobs": []
 }

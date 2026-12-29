@@ -1,4 +1,13 @@
 {
- "run_date": "2026-12-28",
- "jobs": []
+ "run_date": "2026-12-29",
+ "jobs": [
+  {
+   "key": "Astera Labs|2026-149-2",
+   "company": "Astera Labs",
+   "title": "Applied AI for Custom Silicon (Analog & Photonics)",
+   "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4728001005",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-28"
+  }
+ ]
 }
