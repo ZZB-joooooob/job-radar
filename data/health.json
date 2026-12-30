@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-29",
+ "run_date": "2026-12-30",
  "companies": {
   "Analog Devices": {
    "status": "needs_browser",
@@ -76,15 +76,15 @@
   "Texas Instruments": {
    "status": "ok",
    "ats": "oracle",
-   "raw_results": 1584,
+   "raw_results": 1582,
    "matched": 13,
-   "matched_wide": 58,
-   "seconds": 98.8
+   "matched_wide": 59,
+   "seconds": 99.7
   },
   "Cirrus Logic": {
    "status": "ok",
    "ats": "lever",
-   "raw_results": 123,
+   "raw_results": 124,
    "matched": 5,
    "matched_wide": 16,
    "seconds": 1.2
@@ -92,15 +92,15 @@
   "Astera Labs": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 176,
+   "raw_results": 177,
    "matched": 0,
    "matched_wide": 0,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   "Astera Labs (Early Career)": {
    "status": "ok",
    "ats": "greenhouse",
-   "raw_results": 65,
+   "raw_results": 66,
    "matched": 1,
    "matched_wide": 1,
    "seconds": 0.6
@@ -111,7 +111,7 @@
    "raw_results": 1394,
    "matched": 82,
    "matched_wide": 46,
-   "seconds": 444.1
+   "seconds": 354.9
   }
  }
 }

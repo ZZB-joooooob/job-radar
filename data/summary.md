@@ -1,8 +1,8 @@
-# Job radar — 2026-12-29
+# Job radar — 2026-12-30
 
 - Open matches: 101
 - New today: 0
-- Closed since last run: 1
+- Closed since last run: 0
 
 | Company | Status | Matched | Seconds |
 |---|---|---|---|
@@ -18,8 +18,8 @@
 | Microchip | needs_browser |  | 0.0 |
 | Cadence | needs_browser |  | 0.0 |
 | Teledyne FLIR | needs_browser |  | 0.0 |
-| Texas Instruments | ok | 13 | 98.8 |
+| Texas Instruments | ok | 13 | 99.7 |
 | Cirrus Logic | ok | 5 | 1.2 |
-| Astera Labs | ok | 0 | 0.9 |
+| Astera Labs | ok | 0 | 0.8 |
 | Astera Labs (Early Career) | ok | 1 | 0.6 |
-| Apple | ok | 82 | 444.1 |
+| Apple | ok | 82 | 354.9 |
